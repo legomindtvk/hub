@@ -1,0 +1,15 @@
+{
+  "name": "FLL Robotimäng — Bioglow",
+  "short_name": "Bioglow",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060911",
+  "theme_color": "#060911",
+  "icons": [
+    {
+      "src": "LegoMind-removebg-preview_non_transparent_edited-Photoroom.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
