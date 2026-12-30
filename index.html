@@ -1011,7 +1011,7 @@
       t.className = "toast" + (type === "warn" ? " warn" : type === "err" ? " err" : "");
       t.textContent = msg;
       $("#toastContainer").appendChild(t);
-      setTimeout(() => { t.style.opacity = "0"; t.style.transition = "opacity 0.2s"; setTimeout(() => t.remove(), 220); }, 3000);
+      setTimeout(() => { t.style.opacity = "0"; t.style.transition = "opacity 0.2s"; setTimeout(() => t.remove(), 220); }, 3200);
     }
 
     let confirmResolver = null;
@@ -1058,7 +1058,7 @@
           reset: "Uus mäng",
           resetArm: "Klõpsa uuesti",
           send: "Saada statistikasse →",
-          sentToast: (pts, tok) => `Saadetud: ${pts} p ja ${tok} žetooni`,
+          sentToast: (pts, tok, ok, half, fail) => `Saadetud: ${pts} p, ${tok} žetooni (Toimis: ${ok} • Pooleldi: ${half} • Ei: ${fail})`,
           ofPoints: max => `/ ${max} p`,
           constraint: "Annab punkte ainult siis, kui ükski varustus ei puuduta mudelit",
           yn: ["ei", "jah"],
@@ -1154,7 +1154,7 @@
           reset: "New match",
           resetArm: "Click again",
           send: "Send to Stats →",
-          sentToast: (pts, tok) => `Sent: ${pts} pts and ${tok} tokens`,
+          sentToast: (pts, tok, ok, half, fail) => `Sent: ${pts} pts, ${tok} tokens (Done: ${ok} • Partial: ${half} • Fail: ${fail})`,
           ofPoints: max => `/ ${max} pts`,
           constraint: "Scores only if no equipment is touching the model",
           yn: ["no", "yes"],
@@ -1415,10 +1415,33 @@
     let lastSyncState = "connecting";
 
     $("#btnSendToStats").onclick = () => {
-      points = state.total; precision = state.answers.tokens;
-      $("#pointsInput").value = points; $("#precisionVal").textContent = precision;
-      updateCurrentSummary(); switchView("stats");
-      showToast(I18N[lang].scorer.sentToast(points, precision));
+      points = state.total;
+      precision = state.answers.tokens;
+
+      let ok = 0, half = 0, fail = 0;
+      for (let i = 1; i <= 15; i++) {
+        const key = `M${String(i).padStart(2, "0")}`;
+        const pts = state.points[key] ?? 0;
+        const max = state.max[key] ?? 0;
+
+        if (max > 0 && pts >= max) {
+          missionState[key] = "toimis";
+          ok++;
+        } else if (pts > 0) {
+          missionState[key] = "toimis pooleldi";
+          half++;
+        } else {
+          missionState[key] = "ei toiminud";
+          fail++;
+        }
+      }
+
+      $("#pointsInput").value = points;
+      $("#precisionVal").textContent = precision;
+      buildMissionsUI();
+      updateCurrentSummary();
+      switchView("stats");
+      showToast(I18N[lang].scorer.sentToast(points, precision, ok, half, fail));
     };
 
     function applyLangUI() {
