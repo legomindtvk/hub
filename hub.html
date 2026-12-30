@@ -937,62 +937,141 @@
   </nav>
 
   <!-- VIEW 1: BLUE TECHY AVALEHT (HOME HUB) -->
-  <div class="view active" id="view-home">
-    <div class="home-wrap">
-      <div class="hero">
-        <div class="hero-eyebrow" id="homeEyebrow">FLL Robotimäng // Telemeetria &amp; Juhtimiskeskus</div>
-        <h1 id="homeTitle">FLL Robotimängu Keskus</h1>
-        <p id="homeSub">Ühtne juhtimiskeskus robotimängu skoorimiseks, 2:30 võistlustaimeri jälgimiseks ja sõitude töökindluse analüüsiks.</p>
-      </div>
+  /* --- VIEW 1: CLEAN ENGINEERING AVALEHT --- */
+    #view-home {
+      min-height: calc(100vh - var(--nav-h));
+      padding: 48px 20px 64px;
+    }
+    .home-wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .hero {
+      text-align: left;
+      padding: 0 0 20px;
+      border-bottom: 1px solid #1e293b;
+    }
+    .hero-eyebrow {
+      font-family: var(--head);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: #60a5fa;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .hero h1 {
+      font-family: var(--head);
+      font-size: clamp(28px, 4vw, 38px);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: #f1f5f9;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      font-size: 15px;
+      color: #94a3b8;
+      max-width: 620px;
+      line-height: 1.5;
+    }
 
-      <div class="home-kpi-grid">
-        <div class="kpi-tile">
-          <span class="kpi-label" id="hkRunsLbl">Salvestatud sõite</span>
-          <span class="kpi-val cyan" id="hkRuns">0</span>
-        </div>
-        <div class="kpi-tile">
-          <span class="kpi-label" id="hkAvgPtsLbl">Keskmine skoor</span>
-          <span class="kpi-val amber" id="hkAvgPts">0</span>
-        </div>
-        <div class="kpi-tile">
-          <span class="kpi-label" id="hkAvgPctLbl">Keskmine töötamise %</span>
-          <span class="kpi-val" id="hkAvgPct">0.0%</span>
-        </div>
-        <div class="kpi-tile">
-          <span class="kpi-label" id="hkCurrScoreLbl">Punktitabeli hetkeskoor</span>
-          <span class="kpi-val bio" id="hkCurrScore">0</span>
-        </div>
-      </div>
+    .home-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+    }
+    .kpi-tile {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 6px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: #94a3b8;
+    }
+    .kpi-val {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 26px;
+      font-weight: 700;
+      color: #f8fafc;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-val.cyan { color: #38bdf8; }
+    .kpi-val.amber { color: #fbbf24; }
+    .kpi-val.bio { color: #34d399; }
 
-      <div class="hub-cards">
-        <article class="hub-card card-scorer" data-go="scorer">
-          <div class="hub-card-tag" id="cardScorerTag">01 // Skoorikalkulaator</div>
-          <h2 id="cardScorerTitle">Bioglow punktitabel</h2>
-          <p id="cardScorerDesc">Interaktiivne telemeetria-punktitabel kõigi M01–M15 missioonide, varustuse kontrolli ja täpsusžetoonide jaoks. Saada tulemus ühe klõpsuga otse statistikasse.</p>
-          <div class="hub-card-features">
-            <span class="chip" id="chipS1">SVG ringmõõdik</span>
-            <span class="chip">ET / EN</span>
-            <span class="chip" id="chipS2">Sõltuvad reeglid</span>
-            <span class="chip" id="chipS3">Saada statistikasse</span>
-          </div>
-          <button type="button" class="hub-cta" id="cardScorerCta">Ava punktitabel →</button>
-        </article>
-
-        <article class="hub-card card-stats" data-go="stats">
-          <div class="hub-card-tag" id="cardStatsTag">02 // Analüütika &amp; Taimer</div>
-          <h2 id="cardStatsTitle">Statistika &amp; Taimer</h2>
-          <p id="cardStatsDesc">2:30 võistlustaimer helisignaaliga, M01–M15 töökindluse jälgimine, sõitude ajalugu, kuu kokkuvõtted, CSV eksport ja Firebase pilvesünkroon.</p>
-          <div class="hub-card-features">
-            <span class="chip" id="chipT1">2:30 Helitaimer</span>
-            <span class="chip" id="chipT2">Pilv + Võrguühenduseta</span>
-            <span class="chip" id="chipT3">CSV eksport</span>
-          </div>
-          <button type="button" class="hub-cta" id="cardStatsCta">Ava statistika →</button>
-        </article>
-      </div>
-    </div>
-  </div>
-
+    .hub-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .hub-card {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .hub-card:hover {
+      background: #131d33;
+      border-color: #3b82f6;
+    }
+    .hub-card.card-scorer:hover {
+      border-color: #10b981;
+    }
+    .hub-card-tag {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      color: #60a5fa;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .hub-card.card-scorer .hub-card-tag { color: #34d399; }
+    .hub-card h2 {
+      font-family: var(--head);
+      font-size: 21px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+    .hub-card p {
+      font-size: 14px;
+      color: #94a3b8;
+      line-height: 1.5;
+      flex: 1;
+    }
+    .hub-cta {
+      align-self: flex-start;
+      font-family: var(--body);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 6px;
+      border: 0;
+      background: #2563eb;
+      color: #f8fafc;
+      cursor: pointer;
+      margin-top: 6px;
+      transition: background 0.15s ease;
+    }
+    .hub-cta:hover { background: #1d4ed8; }
+    .hub-card.card-scorer .hub-cta {
+      background: #059669;
+      color: #ecfdf5;
+    }
+    .hub-card.card-scorer .hub-cta:hover { background: #047857; }
   <!-- VIEW 2: BIOGLOW SCORER (BIODIVERSITY GREEN) -->
   <div class="view" id="view-scorer">
     <div class="scorer-shell">
