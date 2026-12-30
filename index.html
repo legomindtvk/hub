@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="et">
 <head>
-  <link rel="manifest" href="manifest.json" />
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <title>FLL Robotimäng — Bioglow</title>
@@ -177,6 +176,7 @@
       gap: 6px;
       white-space: nowrap;
     }
+    a.btn { text-decoration: none; }
     .btn:hover:not(:disabled) {
       border-color: var(--border-hover);
       background: rgba(30, 41, 59, 0.95);
@@ -1158,6 +1158,7 @@
       <div class="home-header-actions">
         <button class="btn btn-green" data-go="scorer" id="btnHomeOpenScorer">Ava punktitabel</button>
         <button class="btn" data-go="stats" id="btnHomeOpenStats">Meeskonna statistika</button>
+        <a class="btn" href="https://legomind.ee" target="_blank" rel="noopener noreferrer" id="btnHomeWebsite">Kodulehele ↗</a>
       </div>
     </div>
 
@@ -1465,6 +1466,7 @@
           sub: "Avalik skoorimistööriist ja 2:30 mängutaimer kõigile FLL meeskondadele.",
           openScorer: "Ava punktitabel",
           openStats: "Meeskonna statistika",
+          website: "Kodulehele ↗",
           kMissions: "Missioonid",
           kTime: "Mänguaeg",
           kMax: "Maksimaalne skoor",
@@ -1561,6 +1563,7 @@
           sub: "Public scoring tool and 2:30 match timer for any FLL team.",
           openScorer: "Open Scorer",
           openStats: "Team Stats",
+          website: "Website ↗",
           kMissions: "Missions",
           kTime: "Match Time",
           kMax: "Max Score",
@@ -1769,7 +1772,7 @@
         const card = el("section", { id: "s-" + s.id }, $("#list"));
         const head = el("header", {}, card), h = el("h2", {}, head);
         if (s.id.startsWith("M")) el("small", { textContent: s.id }, h);
-        h.append(sText.name); el("span", { className: "pts", id: "v-" + s.id }, head);
+        h.append(sText.name); el("span", { class: "pts", id: "v-" + s.id }, head);
         if (s.constraint) el("div", { className: "note", textContent: t.constraint }, card);
         s.questions.forEach(q => {
           const qText = sText.q[q.key];
@@ -1958,6 +1961,7 @@
       $("#homeSub").textContent = h.sub;
       $("#btnHomeOpenScorer").textContent = h.openScorer;
       $("#btnHomeOpenStats").textContent = h.openStats;
+      $("#btnHomeWebsite").textContent = h.website;
       $("#hkMissionsLbl").textContent = h.kMissions;
       $("#hkTimeLbl").textContent = h.kTime;
       $("#hkMaxLbl").textContent = h.kMax;
@@ -2321,14 +2325,6 @@
       } catch { lastSyncState = "offline"; renderSyncStatus(); }
     }
     init();
-
-    if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js").catch((err) => {
-          console.log("SW registration failed:", err);
-        });
-      });
-    }
   </script>
 </body>
 </html>
