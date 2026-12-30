@@ -3,72 +3,46 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
-  <title>FLL Keskus // Bioglow</title>
+  <title>FLL Robotimäng — Bioglow</title>
   <link rel="icon" type="image/png" href="data:image/png;base64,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" />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <style>
-    /* --- DEFAULT (TECH BLUE FOR STATS & SHARED SHELL) --- */
     :root {
-      --base: #040b18;
-      --base-deep: #02060f;
-      --bg-grad: radial-gradient(circle at 20% 20%, #0d2548 0%, #040b18 58%, #02060f 100%);
-      --panel: #0a172e;
-      --panel-glow: #0f2547;
-      --line: #1b3a66;
-      --text: #eaf4ff;
-      --dim: #7ea3cc;
-      --accent: #00d4ff;
-      --accent-2: #3b82f6;
-      --bio: #2ef29f;
-      --cyan: #00d4ff;
-      --amber: #ffb547;
-      --danger: #ff5b6e;
-      --danger-dark: #991b1b;
-      --head: "Chakra Petch", ui-monospace, Consolas, monospace;
-      --body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
-      --ease: cubic-bezier(.2, .9, .2, 1);
-      --nav-h: 58px;
-    }
-
-    /* --- BIODIVERSITY GREEN OVERRIDE FOR SCORER --- */
-    body.theme-scorer {
-      --base: #071412;
-      --base-deep: #040c0b;
-      --bg-grad: radial-gradient(circle at 22% 50%, #0e2d24 0%, #071412 60%, #040c0b 100%);
-      --panel: #0d211d;
-      --panel-glow: #112e27;
-      --line: #1d4239;
-      --text: #e6fff6;
-      --dim: #7fb3a3;
-      --accent: #2ef29f;
-      --accent-2: #38d9ff;
-      --cyan: #38d9ff;
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182133;
+      --border: #253046;
+      --border-hover: #3b4d6e;
+      --text: #eef2f7;
+      --muted: #8b9bb4;
+      --blue: #3b82f6;
+      --blue-hover: #2563eb;
+      --blue-soft: rgba(59, 130, 246, 0.14);
+      --green: #10b981;
+      --green-hover: #059669;
+      --green-soft: rgba(16, 185, 129, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.14);
+      --sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+      --nav-h: 56px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html, body { height: 100%; }
     body {
-      font-family: var(--body);
+      font-family: var(--sans);
+      background: var(--bg);
       color: var(--text);
-      background: var(--bg-grad);
       overflow-x: hidden;
       min-height: 100vh;
-      transition: background 0.3s ease;
+      line-height: 1.45;
     }
     body.view-scorer-active { overflow: hidden; }
-    body.theme-home canvas#sky { display: none; }
-    body.theme-home { background: #090e1a; }
 
-    canvas#sky {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* --- TOP NAVIGATION BAR --- */
+    /* --- TOP NAVIGATION --- */
     .top-nav {
       position: sticky;
       top: 0;
@@ -78,324 +52,266 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      padding: 0 16px;
-      background: rgba(9, 14, 26, 0.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid #1e293b;
-      transition: background 0.3s, border-color 0.3s;
-    }
-    body.theme-scorer .top-nav {
-      background: rgba(5, 16, 14, 0.9);
-      border-bottom-color: var(--line);
+      padding: 0 20px;
+      background: rgba(11, 15, 23, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
     }
     .nav-brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       cursor: pointer;
       user-select: none;
       flex-shrink: 0;
     }
-    .nav-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--accent);
-      transition: background 0.3s;
-    }
-    body.theme-home .nav-dot { background: #3b82f6; }
-    .nav-title {
-      font-family: var(--head);
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--text);
-    }
+    .nav-mark { width: 10px; height: 10px; border-radius: 2px; background: var(--blue); }
+    body.theme-scorer .nav-mark { background: var(--green); }
+    .nav-title { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; color: var(--text); }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 4px;
-      background: rgba(15, 23, 42, 0.7);
-      border: 1px solid #1e293b;
-      border-radius: 6px;
+      gap: 2px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 7px;
       padding: 3px;
     }
-    body.theme-scorer .nav-links {
-      background: rgba(2, 6, 15, 0.55);
-      border-color: var(--line);
-    }
     .nav-btn {
-      font-family: var(--head);
+      font-family: var(--sans);
       font-size: 13px;
       font-weight: 600;
-      letter-spacing: 0.02em;
-      color: var(--dim);
+      color: var(--muted);
       background: none;
       border: 0;
-      padding: 6px 12px;
-      border-radius: 4px;
+      padding: 5px 12px;
+      border-radius: 5px;
       cursor: pointer;
-      transition: 0.15s;
+      transition: background 0.15s, color 0.15s;
       white-space: nowrap;
     }
     .nav-btn:hover { color: var(--text); }
-    .nav-btn.active {
-      background: #2563eb;
-      color: #f8fafc;
-    }
-    body.theme-scorer .nav-btn.active {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: var(--base-deep);
-    }
+    .nav-btn.active { background: var(--surface-2); color: var(--text); }
     .lang-switch {
       display: flex;
-      background: #0f172a;
-      border: 1px solid #1e293b;
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 6px;
       overflow: hidden;
       flex-shrink: 0;
     }
-    body.theme-scorer .lang-switch {
-      background: var(--base);
-      border-color: var(--line);
-    }
     .lang-switch button {
-      font-family: var(--head);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      color: var(--dim);
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--muted);
       background: none;
       border: 0;
-      padding: 6px 10px;
+      padding: 5px 9px;
       cursor: pointer;
       transition: 0.15s;
     }
     .lang-switch button:hover { color: var(--text); }
-    .lang-switch button[aria-pressed="true"] {
-      background: #2563eb;
-      color: #f8fafc;
-    }
-    body.theme-scorer .lang-switch button[aria-pressed="true"] {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: var(--base-deep);
-    }
+    .lang-switch button[aria-pressed="true"] { background: var(--surface-2); color: var(--text); }
 
-    /* --- VIEWS --- */
-    .view {
-      position: relative;
-      z-index: 1;
-      display: none;
-      animation: fadeIn 0.22s var(--ease);
-    }
-    .view.active { display: block; }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* --- VIEW 1: CLEAN ENGINEERING AVALEHT --- */
-    #view-home {
-      min-height: calc(100vh - var(--nav-h));
-      padding: 48px 20px 64px;
-    }
-    .home-wrap {
-      max-width: 980px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-    .hero {
-      text-align: left;
-      padding: 0 0 20px;
-      border-bottom: 1px solid #1e293b;
-    }
-    .hero-eyebrow {
-      font-family: var(--head);
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      color: #60a5fa;
-      text-transform: uppercase;
-      margin-bottom: 6px;
-    }
-    .hero h1 {
-      font-family: var(--head);
-      font-size: clamp(28px, 4vw, 38px);
-      font-weight: 700;
-      letter-spacing: 0.01em;
-      color: #f1f5f9;
-      margin-bottom: 6px;
-    }
-    .hero p {
-      font-size: 15px;
-      color: #94a3b8;
-      max-width: 620px;
-      line-height: 1.5;
-    }
-
-    .home-kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 10px;
-    }
-    .kpi-tile {
-      background: #0f172a;
-      border: 1px solid #1e293b;
-      border-radius: 6px;
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-    .kpi-label {
-      font-size: 12px;
-      font-weight: 500;
-      color: #94a3b8;
-    }
-    .kpi-val {
-      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-      font-size: 26px;
-      font-weight: 700;
-      color: #f8fafc;
-      font-variant-numeric: tabular-nums;
-    }
-    .kpi-val.cyan { color: #38bdf8; }
-    .kpi-val.amber { color: #fbbf24; }
-    .kpi-val.bio { color: #34d399; }
-
-    .hub-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 16px;
-    }
-    .hub-card {
-      background: #0f172a;
-      border: 1px solid #1e293b;
-      border-radius: 8px;
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      cursor: pointer;
-      transition: border-color 0.15s ease, background 0.15s ease;
-    }
-    .hub-card:hover {
-      background: #131d33;
-      border-color: #3b82f6;
-    }
-    .hub-card.card-scorer:hover {
-      border-color: #10b981;
-    }
-    .hub-card-tag {
-      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-      font-size: 11px;
-      font-weight: 600;
-      color: #60a5fa;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-    .hub-card.card-scorer .hub-card-tag { color: #34d399; }
-    .hub-card h2 {
-      font-family: var(--head);
-      font-size: 21px;
-      font-weight: 700;
-      color: #f8fafc;
-    }
-    .hub-card p {
-      font-size: 14px;
-      color: #94a3b8;
-      line-height: 1.5;
-      flex: 1;
-    }
-    .hub-cta {
-      align-self: flex-start;
-      font-family: var(--body);
-      font-size: 13.5px;
-      font-weight: 600;
-      padding: 8px 16px;
-      border-radius: 6px;
-      border: 0;
-      background: #2563eb;
-      color: #f8fafc;
-      cursor: pointer;
-      margin-top: 6px;
-      transition: background 0.15s ease;
-    }
-    .hub-cta:hover { background: #1d4ed8; }
-    .hub-card.card-scorer .hub-cta {
-      background: #059669;
-      color: #ecfdf5;
-    }
-    .hub-card.card-scorer .hub-cta:hover { background: #047857; }
-
-    /* --- COMMON BUTTONS --- */
+    /* --- BUTTONS --- */
     .btn {
-      font-family: var(--head);
+      font-family: var(--sans);
       font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      border: 1px solid var(--line);
-      border-radius: 8px 3px 8px 3px;
-      padding: 9px 14px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 8px 14px;
       cursor: pointer;
       color: var(--text);
-      background: var(--panel);
-      transition: 0.2s;
+      background: var(--surface-2);
+      transition: background 0.15s, border-color 0.15s;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      text-decoration: none;
+      white-space: nowrap;
     }
-    .btn:hover:not(:disabled) {
-      border-color: var(--accent);
-      box-shadow: 0 0 14px rgba(0, 212, 255, 0.2);
+    .btn:hover:not(:disabled) { border-color: var(--border-hover); background: #202c42; }
+    .btn:active:not(:disabled) { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-blue { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .btn-blue:hover:not(:disabled) { background: var(--blue-hover); border-color: var(--blue-hover); }
+    .btn-green { background: var(--green); border-color: var(--green); color: #052e1e; }
+    .btn-green:hover:not(:disabled) { background: var(--green-hover); border-color: var(--green-hover); color: #fff; }
+    .btn-amber { background: var(--amber); border-color: var(--amber); color: #1c1102; }
+    .btn-amber:hover:not(:disabled) { background: #d97706; border-color: #d97706; color: #fff; }
+    .btn-danger { background: var(--red-soft); border-color: rgba(239, 68, 68, 0.4); color: #fca5a5; }
+    .btn-danger:hover:not(:disabled) { background: var(--red); border-color: var(--red); color: #fff; }
+    .btn-sm { padding: 6px 10px; font-size: 12px; }
+
+    /* --- VIEWS --- */
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* --- VIEW 1: PUBLIC HOMEPAGE --- */
+    #view-home {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
     }
-    .btn:active:not(:disabled) { transform: scale(0.97); }
-    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
-    .btn-bio {
-      background: linear-gradient(135deg, var(--bio), var(--cyan));
-      color: #04110e;
-      border-color: transparent;
+    .home-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
     }
-    .btn-bio:hover:not(:disabled) { box-shadow: 0 0 18px rgba(46, 242, 159, 0.35); }
-    .btn-blue {
-      background: linear-gradient(135deg, var(--cyan), var(--accent-2));
-      color: var(--base-deep);
-      border-color: transparent;
+    .home-header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
     }
-    .btn-amber {
-      background: var(--amber);
-      color: #1c1002;
-      border-color: var(--amber);
+    .home-header p { font-size: 14.5px; color: var(--muted); }
+    .home-header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .home-kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
     }
-    .btn-danger {
-      background: rgba(255, 91, 110, 0.14);
-      border-color: rgba(255, 91, 110, 0.45);
-      color: #ff8e9b;
+    .kpi-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
     }
-    .btn-danger:hover:not(:disabled) {
-      background: var(--danger);
-      color: #fff;
-      border-color: var(--danger);
+    .kpi-box .label { font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
+    .kpi-box .value {
+      font-family: var(--mono);
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
     }
-    .btn-danger-dark {
-      background: rgba(153, 27, 27, 0.25);
-      border-color: rgba(255, 91, 110, 0.35);
-      color: #fca5a5;
+    .kpi-box .value.green { color: #34d399; }
+    .kpi-box .value.blue { color: #60a5fa; }
+    .kpi-box .value.amber { color: #fbbf24; }
+
+    .home-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+      align-items: start;
+      margin-bottom: 20px;
     }
-    .btn-danger-dark:hover:not(:disabled) {
-      background: var(--danger-dark);
-      color: #fff;
+    @media (max-width: 860px) { .home-grid { grid-template-columns: 1fr; } }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
     }
-    .btn-sm { padding: 7px 11px; font-size: 12px; }
+    .panel-head {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .panel-head h2 { font-size: 14px; font-weight: 600; color: var(--text); }
+    .panel-body { padding: 16px; }
+
+    .tool-stack { display: flex; flex-direction: column; gap: 14px; }
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .tool-card:hover { background: var(--surface-2); border-color: var(--blue); }
+    .tool-card.scorer-card:hover { border-color: var(--green); }
+    .tool-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .tool-card p { font-size: 13.5px; color: var(--muted); margin-bottom: 14px; }
+    .tool-card .meta { font-family: var(--mono); font-size: 12.5px; color: #34d399; font-weight: 600; }
+    .tool-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .team-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    /* Home Public Timer */
+    .home-timer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .home-timer-val {
+      font-family: var(--mono);
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+    }
+    .home-timer-val.timer-urgent { color: #f87171; }
+    .home-timer-btns { display: flex; gap: 8px; }
+
+    /* Home Quick Reference Grid */
+    .ref-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 8px;
+    }
+    .ref-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+      text-align: left;
+      color: var(--text);
+      font-family: var(--sans);
+    }
+    .ref-item:hover { border-color: var(--green); background: var(--surface-2); }
+    .ref-left { min-width: 0; }
+    .ref-id { font-family: var(--mono); font-size: 11px; font-weight: 700; color: #34d399; display: block; }
+    .ref-name { font-size: 12.5px; font-weight: 500; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+    .ref-max { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--amber); flex-shrink: 0; }
 
     /* --- VIEW 2: BIOGLOW SCORER --- */
     .scorer-shell {
       display: grid;
-      grid-template-columns: minmax(340px, 32%) 1fr;
+      grid-template-columns: minmax(320px, 31%) 1fr;
       height: calc(100vh - var(--nav-h));
     }
     .scorer-aside {
@@ -403,151 +319,104 @@
       flex-direction: column;
       justify-content: center;
       align-items: center;
-      gap: 2.2vh;
-      padding: 20px 24px;
-      border-right: 1px solid var(--line);
-      background: linear-gradient(180deg, rgba(7, 20, 18, 0.88), rgba(5, 16, 14, 0.82));
-      backdrop-filter: blur(6px);
+      gap: 20px;
+      padding: 24px;
+      border-right: 1px solid var(--border);
+      background: var(--surface);
       min-height: 0;
     }
     .brand-row { width: 100%; }
-    .scorer-aside h1 {
-      font-family: var(--head);
-      font-size: 26px;
-      letter-spacing: 0.03em;
-      color: var(--text);
-      text-shadow: 0 0 18px rgba(46, 242, 159, 0.2);
-    }
-    .eyebrow {
-      font-family: var(--head);
-      font-size: 11px;
-      letter-spacing: 0.14em;
-      color: var(--bio);
-      text-transform: uppercase;
-      margin-top: 2px;
-      opacity: 0.9;
-    }
-    .gauge {
-      width: min(100%, 56vh);
-      aspect-ratio: 1;
-      filter: drop-shadow(0 0 24px rgba(46, 242, 159, 0.12));
-    }
-    .track { fill: none; stroke: var(--line); stroke-width: 14; stroke-linecap: round; }
+    .scorer-aside h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
+    .scorer-sub { font-size: 12.5px; color: #34d399; font-weight: 600; margin-top: 2px; }
+    .gauge { width: min(100%, 50vh); aspect-ratio: 1; }
+    .track { fill: none; stroke: #222d40; stroke-width: 14; stroke-linecap: round; }
     .fill {
       fill: none;
-      stroke: var(--bio);
+      stroke: var(--green);
       stroke-width: 14;
       stroke-linecap: round;
-      transition: stroke-dasharray 0.7s var(--ease), stroke 0.3s, filter 0.3s;
+      transition: stroke-dasharray 0.5s ease, stroke 0.25s;
     }
-    .fill.full { stroke: var(--amber); filter: drop-shadow(0 0 6px rgba(255, 181, 71, 0.55)); }
-    .hit { fill: none; stroke: transparent; stroke-width: 34; cursor: pointer; pointer-events: stroke; }
-    .hit:hover { stroke: rgba(46, 242, 159, 0.16); }
+    .fill.full { stroke: var(--amber); }
+    .hit { fill: none; stroke: transparent; stroke-width: 32; cursor: pointer; pointer-events: stroke; }
+    .hit:hover { stroke: rgba(16, 185, 129, 0.14); }
     .hit:focus { outline: none; }
-    .hit:focus-visible { outline: none; stroke: rgba(255, 181, 71, 0.5); }
-    .tag { fill: var(--dim); font: 700 10.5px var(--head); text-anchor: middle; dominant-baseline: middle; }
-    .sweep { fill: none; stroke: var(--cyan); stroke-width: 1.5; stroke-dasharray: 60 400; animation: spin 5s linear infinite; opacity: 0.75; }
-    .ticks { fill: none; stroke: rgba(46, 242, 159, 0.23); stroke-width: 4; stroke-dasharray: 1.5 8; animation: spin 60s linear infinite reverse; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    .total { fill: var(--text); font-family: var(--head); font-size: 58px; font-weight: 700; text-anchor: middle; font-variant-numeric: tabular-nums; }
-    .of { fill: var(--bio); font: 500 12px var(--head); text-anchor: middle; letter-spacing: 0.06em; }
-    .aside-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: center;
-      width: 100%;
-    }
-    #reset.arm {
-      background: var(--amber);
-      border-color: var(--amber);
-      color: var(--base-deep);
-      box-shadow: 0 0 18px rgba(255, 181, 71, 0.35);
-    }
+    .hit:focus-visible { stroke: rgba(245, 158, 11, 0.5); }
+    .tag { fill: var(--muted); font: 600 10px var(--mono); text-anchor: middle; dominant-baseline: middle; }
+    .total { fill: var(--text); font-family: var(--mono); font-size: 54px; font-weight: 700; text-anchor: middle; font-variant-numeric: tabular-nums; }
+    .of { fill: var(--muted); font: 500 12px var(--sans); text-anchor: middle; }
+    .aside-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; width: 100%; }
+    #reset.arm { background: var(--amber); border-color: var(--amber); color: #1c1102; }
+
     #list {
       overflow-y: auto;
-      padding: 18px 20px 32px;
+      padding: 18px 20px 36px;
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
       gap: 12px;
       align-content: start;
       scroll-behavior: smooth;
-      scrollbar-width: thin;
-      scrollbar-color: var(--line) transparent;
     }
     #list section {
-      position: relative;
       padding: 14px 16px;
-      background: rgba(13, 33, 29, 0.85);
-      backdrop-filter: blur(4px);
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--line);
-      border-radius: 12px 3px 12px 3px;
-      transition: border-color 0.3s, background 0.3s, box-shadow 0.3s;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--border);
+      border-radius: 8px;
+      transition: border-color 0.2s, background 0.2s;
     }
-    #list section.lit {
-      border-left-color: var(--bio);
-      background: linear-gradient(135deg, rgba(17, 46, 39, 0.9), rgba(13, 33, 29, 0.86));
-      box-shadow: 0 0 18px rgba(46, 242, 159, 0.08);
-    }
-    #list section.ping { animation: ping 1.2s; }
-    @keyframes ping { 20%, 60% { border-color: var(--amber); box-shadow: 0 0 22px rgba(255, 181, 71, 0.4); } }
+    #list section.lit { border-left-color: var(--green); }
+    #list section.ping { animation: ping 1s; }
+    @keyframes ping { 25%, 65% { border-color: var(--amber); } }
     #list header { display: flex; align-items: baseline; gap: 10px; }
-    #list h2 { font-family: var(--head); font-size: 18px; flex: 1; }
-    #list h2 small { font-size: 13px; color: var(--cyan); margin-right: 10px; }
-    .pts { font-family: var(--head); font-weight: 700; color: var(--amber); }
-    .pts.pop { animation: flick 0.35s steps(2, end); }
-    @keyframes flick { 0%, 60% { opacity: 0.15; } }
-    .note { font-size: 12px; color: var(--dim); margin-top: 3px; }
-    .q { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; transition: opacity 0.3s; }
-    .q.off { opacity: 0.32; }
-    .q p { flex: 1 1 180px; font-size: 14px; line-height: 1.4; }
+    #list h2 { font-size: 15.5px; font-weight: 600; flex: 1; }
+    #list h2 small { font-family: var(--mono); font-size: 12px; color: #34d399; margin-right: 8px; font-weight: 600; }
+    .pts { font-family: var(--mono); font-size: 13.5px; font-weight: 700; color: var(--amber); }
+    .note { font-size: 12px; color: var(--muted); margin-top: 3px; }
+    .q { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; transition: opacity 0.2s; }
+    .q.off { opacity: 0.35; }
+    .q p { flex: 1 1 180px; font-size: 13.5px; color: #d5dce6; }
     .seg {
       position: relative;
       display: flex;
-      background: var(--base);
-      border: 1px solid var(--line);
-      border-radius: 6px 2px 6px 2px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
       overflow: hidden;
     }
     .seg button {
       position: relative;
       z-index: 1;
-      font-family: var(--head);
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--text);
+      font-family: var(--sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
       background: none;
       border: 0;
-      min-width: 38px;
-      padding: 7px 10px;
+      min-width: 36px;
+      padding: 6px 10px;
       cursor: pointer;
       text-transform: capitalize;
-      transition: color 0.2s;
+      transition: color 0.15s;
     }
-    .seg button[aria-pressed="true"] { color: var(--base-deep); }
+    .seg button:hover:not(:disabled) { color: var(--text); }
+    .seg button[aria-pressed="true"] { color: #052e1e; }
     .seg button:disabled { cursor: default; }
     .blob {
       position: absolute;
       top: 0; bottom: 0; left: 0;
-      background: linear-gradient(135deg, var(--bio), var(--cyan));
+      background: var(--green);
       opacity: 0;
-      transition: transform 0.3s var(--ease), width 0.3s var(--ease), opacity 0.2s;
+      transition: transform 0.2s ease, width 0.2s ease, opacity 0.15s;
     }
 
-    /* --- VIEW 3: STATS & TIMER (TECH BLUE) --- */
+    /* --- VIEW 3: STATS & TIMER --- */
     #view-stats { padding-bottom: 90px; }
-    .stats-toolbar {
-      max-width: 1280px;
-      margin: 14px auto 0;
-      padding: 0 14px;
-    }
+    .stats-toolbar { max-width: 1280px; margin: 16px auto 0; padding: 0 20px; }
     .stats-toolbar-inner {
-      background: rgba(10, 23, 46, 0.88);
-      backdrop-filter: blur(8px);
-      border: 1px solid var(--line);
-      border-left: 3px solid var(--cyan);
-      border-radius: 12px 3px 12px 3px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
       padding: 12px 16px;
       display: flex;
       flex-wrap: wrap;
@@ -556,251 +425,206 @@
       gap: 12px;
     }
     .timer-box {
-      background: var(--base);
-      border: 1px solid var(--line);
-      padding: 8px 14px;
-      border-radius: 8px 3px 8px 3px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 6px;
       display: flex;
       align-items: center;
       gap: 12px;
     }
     #timerDisplay {
-      font-family: var(--head);
-      font-size: 30px;
+      font-family: var(--mono);
+      font-size: 26px;
       font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--cyan);
+      color: var(--text);
       font-variant-numeric: tabular-nums;
-      min-width: 82px;
+      min-width: 78px;
     }
-    .timer-urgent { color: var(--danger) !important; text-shadow: 0 0 14px rgba(255, 91, 110, 0.5); }
+    .timer-urgent { color: #f87171 !important; }
     .timer-btns { display: flex; gap: 6px; }
-    .toolbar-meta {
-      flex: 1 1 220px;
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-    #currentSummary { font-family: var(--head); font-size: 13.5px; font-weight: 700; color: var(--text); }
-    #syncStatus { font-size: 11.5px; color: var(--dim); font-weight: 600; }
+    .toolbar-meta { flex: 1 1 220px; display: flex; flex-direction: column; gap: 2px; }
+    #currentSummary { font-family: var(--mono); font-size: 12.5px; font-weight: 600; color: var(--text); }
+    #syncStatus { font-size: 11.5px; color: var(--muted); font-weight: 500; }
     .toolbar-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
     .role-badge {
-      font-family: var(--head);
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 7px 12px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
       border-radius: 999px;
-      border: 1px solid var(--line);
+      border: 1px solid var(--border);
       cursor: pointer;
     }
-    .role-viewer { background: rgba(2, 6, 15, 0.65); color: var(--dim); }
-    .role-editor { background: var(--bio); color: #04110e; border-color: var(--bio); }
+    .role-viewer { background: var(--surface-2); color: var(--muted); }
+    .role-editor { background: var(--green-soft); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
 
     .stats-main {
       max-width: 1280px;
       margin: 0 auto;
-      padding: 14px;
+      padding: 16px 20px;
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 14px;
+      gap: 16px;
     }
     @media (min-width: 940px) {
-      #view-stats { padding-bottom: 28px; }
-      .stats-main { grid-template-columns: 400px minmax(0, 1fr); align-items: start; }
+      #view-stats { padding-bottom: 32px; }
+      .stats-main { grid-template-columns: 390px minmax(0, 1fr); align-items: start; }
       .mobile-save-bar { display: none !important; }
       .save-footer { display: block !important; }
     }
-    .card {
-      background: rgba(10, 23, 46, 0.86);
-      backdrop-filter: blur(6px);
-      border: 1px solid var(--line);
-      border-radius: 12px 3px 12px 3px;
-      overflow: hidden;
-    }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
     .card-header {
-      padding: 12px 16px;
-      font-family: var(--head);
+      padding: 11px 16px;
       font-size: 12px;
       font-weight: 700;
-      color: var(--cyan);
-      letter-spacing: 0.08em;
-      border-bottom: 1px solid var(--line);
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 8px;
-      background: rgba(2, 6, 15, 0.4);
+      background: rgba(24, 33, 51, 0.35);
     }
     .editing-banner {
       display: none;
-      background: rgba(255, 181, 71, 0.14);
-      color: var(--amber);
+      background: var(--amber-soft);
+      color: #fbbf24;
       padding: 8px 14px;
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 600;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid rgba(255, 181, 71, 0.35);
+      border-bottom: 1px solid rgba(245, 158, 11, 0.3);
     }
     .editing-banner.active { display: flex; }
 
-    .missions-list { padding: 6px 12px; }
+    .missions-list { padding: 4px 12px; }
     .mission-row {
       display: flex;
       align-items: center;
       gap: 8px;
       padding: 7px 0;
-      border-bottom: 1px solid rgba(27, 58, 102, 0.45);
+      border-bottom: 1px solid rgba(37, 48, 70, 0.55);
     }
     .mission-row:last-child { border-bottom: none; }
-    .mission-name {
-      font-family: var(--head);
-      font-weight: 700;
-      font-size: 14px;
-      width: 38px;
-      flex-shrink: 0;
-      color: var(--cyan);
-    }
-    .pill-group {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 5px;
-      flex: 1;
-      min-width: 0;
-    }
+    .mission-name { font-family: var(--mono); font-weight: 600; font-size: 13px; width: 38px; flex-shrink: 0; color: var(--text); }
+    .pill-group { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; flex: 1; min-width: 0; }
     .pill {
-      font-family: var(--head);
-      padding: 9px 4px;
+      font-family: var(--sans);
+      padding: 8px 4px;
       font-size: 12px;
-      font-weight: 700;
-      border-radius: 6px 2px 6px 2px;
-      border: 1px solid var(--line);
-      background: var(--base);
-      color: var(--dim);
+      font-weight: 600;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
       cursor: pointer;
       text-align: center;
-      transition: 0.15s;
+      transition: 0.12s;
     }
-    .pill:hover { color: var(--text); border-color: var(--dim); }
-    .pill.active-fail { background: rgba(255, 91, 110, 0.22); border-color: var(--danger); color: #ff99a5; }
-    .pill.active-half { background: rgba(255, 181, 71, 0.22); border-color: var(--amber); color: var(--amber); }
-    .pill.active-ok { background: linear-gradient(135deg, var(--bio), var(--cyan)); border-color: transparent; color: #04110e; }
+    .pill:hover { color: var(--text); border-color: var(--border-hover); }
+    .pill.active-fail { background: var(--red-soft); border-color: rgba(239, 68, 68, 0.6); color: #fca5a5; }
+    .pill.active-half { background: var(--amber-soft); border-color: rgba(245, 158, 11, 0.6); color: #fcd34d; }
+    .pill.active-ok { background: var(--green-soft); border-color: rgba(16, 185, 129, 0.6); color: #6ee7b7; }
 
     .precision-row, .points-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
       padding: 12px 16px;
-      background: rgba(2, 6, 15, 0.42);
-      border-top: 1px solid var(--line);
+      background: rgba(24, 33, 51, 0.3);
+      border-top: 1px solid var(--border);
       font-weight: 600;
-      font-size: 14px;
+      font-size: 13.5px;
     }
     .precision-controls { display: flex; align-items: center; gap: 10px; }
     .precision-btn {
-      width: 36px; height: 36px;
-      font-family: var(--head);
-      font-size: 19px; font-weight: 700;
-      background: var(--panel-glow);
+      width: 34px; height: 34px;
+      font-family: var(--mono);
+      font-size: 18px; font-weight: 700;
+      background: var(--surface-2);
       color: var(--text);
-      border: 1px solid var(--line);
-      border-radius: 6px 2px 6px 2px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
       cursor: pointer;
     }
-    .precision-btn:hover { border-color: var(--cyan); }
-    #precisionVal { font-family: var(--head); font-size: 20px; font-weight: 700; min-width: 24px; text-align: center; color: var(--cyan); }
+    .precision-btn:hover { border-color: var(--border-hover); }
+    #precisionVal { font-family: var(--mono); font-size: 18px; font-weight: 700; min-width: 24px; text-align: center; }
     #pointsInput {
-      width: 110px;
-      padding: 8px 10px;
-      font-family: var(--head);
-      font-size: 18px;
+      width: 104px;
+      padding: 7px 10px;
+      font-family: var(--mono);
+      font-size: 17px;
       font-weight: 700;
       text-align: center;
-      border: 1px solid var(--line);
-      border-radius: 6px 2px 6px 2px;
-      background: var(--base);
-      color: var(--amber);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: var(--bg);
+      color: var(--text);
     }
-    #pointsInput:focus { outline: 2px solid var(--cyan); border-color: var(--cyan); }
+    #pointsInput:focus { outline: 2px solid var(--blue); border-color: var(--blue); }
 
     .save-footer { padding: 12px 14px; display: none; }
-    .save-footer .btn { width: 100%; padding: 12px; font-size: 14px; }
+    .save-footer .btn { width: 100%; padding: 11px; font-size: 14px; }
 
     .mobile-save-bar {
       position: fixed;
       bottom: 0; left: 0; right: 0;
       z-index: 60;
-      background: rgba(4, 11, 24, 0.94);
-      backdrop-filter: blur(10px);
-      border-top: 1px solid var(--line);
+      background: rgba(11, 15, 23, 0.96);
+      border-top: 1px solid var(--border);
       padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
       display: flex;
       gap: 10px;
       align-items: center;
     }
-    .mobile-save-bar .btn { flex: 1; padding: 12px; }
-    .mobile-pct-badge { font-family: var(--head); font-weight: 700; font-size: 13px; color: var(--amber); white-space: nowrap; }
+    .mobile-save-bar .btn { flex: 1; padding: 11px; }
+    .mobile-pct-badge { font-family: var(--mono); font-weight: 600; font-size: 12.5px; color: var(--text); white-space: nowrap; }
 
-    .right-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-    .stats-kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .right-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+    .stats-kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
     @media (min-width: 600px) { .stats-kpi-grid { grid-template-columns: repeat(4, 1fr); } }
-    .kpi-card {
-      background: rgba(10, 23, 46, 0.86);
-      border: 1px solid var(--line);
-      border-top: 2px solid var(--cyan);
-      border-radius: 10px 3px 10px 3px;
-      padding: 12px 14px;
-    }
-    .kpi-title { font-family: var(--head); font-size: 10px; font-weight: 700; color: var(--dim); letter-spacing: 0.08em; }
-    .kpi-value { font-family: var(--head); font-size: 24px; font-weight: 700; margin-top: 3px; color: var(--text); font-variant-numeric: tabular-nums; }
+    .kpi-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
+    .kpi-title { font-size: 11px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-family: var(--mono); font-size: 24px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
 
-    .tabs-bar { display: flex; border-bottom: 1px solid var(--line); background: rgba(2, 6, 15, 0.45); }
+    .tabs-bar { display: flex; border-bottom: 1px solid var(--border); background: rgba(24, 33, 51, 0.35); }
     .tab-btn {
       flex: 1;
-      font-family: var(--head);
-      font-size: 12.5px;
-      font-weight: 700;
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
       background: transparent;
-      color: var(--dim);
+      color: var(--muted);
       border: 0;
-      border-bottom: 3px solid transparent;
-      padding: 13px 6px;
+      border-bottom: 2px solid transparent;
+      padding: 12px 8px;
       cursor: pointer;
-      transition: 0.2s;
     }
     .tab-btn:hover { color: var(--text); }
-    .tab-btn.active {
-      color: var(--cyan);
-      background: rgba(15, 37, 71, 0.6);
-      border-bottom-color: var(--cyan);
-    }
+    .tab-btn.active { color: var(--text); border-bottom-color: var(--blue); }
     .tab-content { padding: 12px; display: none; }
     .tab-content.active { display: block; }
     .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 520px; }
-    th, td { padding: 10px 8px; text-align: center; border-bottom: 1px solid rgba(27, 58, 102, 0.55); white-space: nowrap; }
-    th {
-      font-family: var(--head);
-      background: rgba(2, 6, 15, 0.55);
-      color: var(--dim);
-      font-weight: 700;
-      font-size: 11.5px;
-      letter-spacing: 0.05em;
-    }
-    tbody tr { cursor: pointer; transition: background 0.15s; }
-    tbody tr:hover { background: rgba(0, 212, 255, 0.08); }
-    tr.selected-row { background: rgba(0, 212, 255, 0.18) !important; outline: 1px solid var(--cyan); }
-    tr.pct-high { background: rgba(46, 242, 159, 0.12); color: var(--bio); }
-    tr.pct-mid { background: rgba(255, 181, 71, 0.12); color: var(--amber); }
-    tr.pct-low { background: rgba(255, 91, 110, 0.12); color: #ff99a5; }
+    table.data-table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 520px; }
+    .data-table th, .data-table td { padding: 9px 8px; text-align: center; border-bottom: 1px solid rgba(37, 48, 70, 0.65); white-space: nowrap; }
+    .data-table th { font-size: 11.5px; font-weight: 600; color: var(--muted); background: rgba(24, 33, 51, 0.35); }
+    .data-table tbody tr { cursor: pointer; transition: background 0.12s; }
+    .data-table tbody tr:hover { background: rgba(255, 255, 255, 0.03); }
+    tr.selected-row { background: var(--blue-soft) !important; }
+    tr.pct-high { background: rgba(16, 185, 129, 0.08); color: #6ee7b7; }
+    tr.pct-mid { background: rgba(245, 158, 11, 0.08); color: #fcd34d; }
+    tr.pct-low { background: rgba(239, 68, 68, 0.08); color: #fca5a5; }
     .table-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
 
     /* --- MODALS & TOASTS --- */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(2, 6, 15, 0.78);
-      backdrop-filter: blur(4px);
+      background: rgba(5, 8, 14, 0.78);
       z-index: 120;
       display: none;
       align-items: center;
@@ -809,30 +633,29 @@
     }
     .modal-backdrop.open { display: flex; }
     .modal-card {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-top: 3px solid var(--cyan);
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 10px;
       padding: 22px;
       width: 100%;
       max-width: 380px;
-      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
     }
-    .modal-card h2 { font-family: var(--head); font-size: 20px; margin-bottom: 6px; color: var(--text); }
-    .modal-card p { font-size: 13px; color: var(--dim); margin-bottom: 16px; line-height: 1.5; }
+    .modal-card h2 { font-size: 18px; font-weight: 700; margin-bottom: 6px; }
+    .modal-card p { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
     .form-field { margin-bottom: 12px; }
-    .form-field label { display: block; font-size: 12px; font-weight: 700; margin-bottom: 5px; color: var(--dim); }
+    .form-field label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; color: var(--muted); }
     .form-field input {
       width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--line);
+      padding: 9px 12px;
+      border: 1px solid var(--border);
       border-radius: 6px;
-      background: var(--base);
+      background: var(--bg);
       color: var(--text);
       font-size: 14px;
     }
-    .form-field input:focus { outline: 2px solid var(--cyan); border-color: var(--cyan); }
-    .login-error { color: #ff8e9b; font-size: 12px; font-weight: 700; margin-bottom: 10px; display: none; }
+    .form-field input:focus { outline: 2px solid var(--blue); border-color: var(--blue); }
+    .login-error { color: #fca5a5; font-size: 12px; font-weight: 600; margin-bottom: 10px; display: none; }
     .modal-actions { display: flex; gap: 8px; justify-content: flex-end; }
 
     #toastContainer {
@@ -847,49 +670,44 @@
     }
     .toast {
       pointer-events: auto;
-      background: rgba(10, 23, 46, 0.96);
-      border: 1px solid var(--cyan);
-      border-left: 4px solid var(--cyan);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--blue);
       color: var(--text);
-      padding: 11px 16px;
+      padding: 10px 14px;
       border-radius: 6px;
-      font-size: 13.5px;
-      font-weight: 600;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
-      animation: toastIn 0.25s var(--ease);
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
     }
-    .toast.warn { border-color: var(--amber); border-left-color: var(--amber); color: var(--amber); }
-    .toast.err { border-color: var(--danger); border-left-color: var(--danger); color: #ff99a5; }
-    @keyframes toastIn { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
+    .toast.warn { border-left-color: var(--amber); }
+    .toast.err { border-left-color: var(--red); }
 
-    button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+    button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 
     @media (max-width: 860px) {
       body.view-scorer-active { overflow: auto; }
       .scorer-shell { display: block; height: auto; }
-      .scorer-aside { border-right: 0; border-bottom: 1px solid var(--line); }
+      .scorer-aside { border-right: 0; border-bottom: 1px solid var(--border); }
       #list { overflow: visible; grid-template-columns: 1fr; }
-      .gauge { width: min(100%, 340px); }
+      .gauge { width: min(100%, 320px); }
       .nav-title { display: none; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+      .stats-toolbar, .stats-main { padding-left: 14px; padding-right: 14px; }
     }
   </style>
 </head>
 <body class="theme-home">
-  <canvas id="sky"></canvas>
 
-  <!-- SHARED TOP NAVIGATION -->
+  <!-- TOP NAVIGATION -->
   <nav class="top-nav">
     <div class="nav-brand" data-go="home">
-      <span class="nav-dot"></span>
-      <span class="nav-title">FLL Robotimäng</span>
+      <span class="nav-mark"></span>
+      <span class="nav-title">FLL Bioglow</span>
     </div>
     <div class="nav-links" role="tablist">
       <button class="nav-btn active" data-go="home" id="navHome">Avaleht</button>
       <button class="nav-btn" data-go="scorer" id="navScorer">Punktitabel</button>
-      <button class="nav-btn" data-go="stats" id="navStats">Statistika &amp; Taimer</button>
+      <button class="nav-btn" data-go="stats" id="navStats">Statistika</button>
     </div>
     <div class="lang-switch" role="group" aria-label="Language">
       <button type="button" data-lang="et" aria-pressed="true">ET</button>
@@ -897,71 +715,102 @@
     </div>
   </nav>
 
-  <!-- VIEW 1: AVALEHT (CLEAN HOME HUB) -->
+  <!-- VIEW 1: PUBLIC HOMEPAGE -->
   <div class="view active" id="view-home">
-    <div class="home-wrap">
-      <div class="hero">
-        <div class="hero-eyebrow" id="homeEyebrow">FLL Robotimäng</div>
-        <h1 id="homeTitle">Meeskonna töölaud</h1>
-        <p id="homeSub">Punktitabel, 2:30 mängutaimer ja sõitude statistika ühes kohas.</p>
+    <div class="home-header">
+      <div>
+        <h1 id="homeTitle">Bioglow punktitabel ja taimer</h1>
+        <p id="homeSub">Avalik skoorimistööriist ja 2:30 mängutaimer kõigile FLL meeskondadele.</p>
+      </div>
+      <div class="home-header-actions">
+        <button class="btn btn-green" data-go="scorer" id="btnHomeOpenScorer">Ava punktitabel</button>
+        <button class="btn" data-go="stats" id="btnHomeOpenStats">Meeskonna statistika</button>
+      </div>
+    </div>
+
+    <div class="home-kpis">
+      <div class="kpi-box">
+        <div class="label" id="hkMissionsLbl">Missioonid</div>
+        <div class="value">M01–M15</div>
+      </div>
+      <div class="kpi-box">
+        <div class="label" id="hkTimeLbl">Mänguaeg</div>
+        <div class="value blue">2:30</div>
+      </div>
+      <div class="kpi-box">
+        <div class="label" id="hkMaxLbl">Maksimaalne skoor</div>
+        <div class="value amber" id="hkMaxScore">500</div>
+      </div>
+      <div class="kpi-box">
+        <div class="label" id="hkHeightLbl">Stardiala kõrgus</div>
+        <div class="value green">305 mm</div>
+      </div>
+    </div>
+
+    <div class="home-grid">
+      <!-- Left: Public Scorer Launch Card -->
+      <div class="tool-card scorer-card" data-go="scorer">
+        <h3><span id="cardScorerTitle">Bioglow punktitabel</span> <span>→</span></h3>
+        <p id="cardScorerDesc">Arvesta varustuse kontroll, kõik M01–M15 missioonid ja täpsusžetoonid. Töötab kohe ilma sisselogimiseta.</p>
+        <div class="tool-card-footer">
+          <div class="meta" id="cardScorerMeta">Hetkeskoor: 0 p</div>
+          <span class="btn btn-green btn-sm" id="cardScorerBtn">Alusta skoorimist</span>
+        </div>
       </div>
 
-      <div class="home-kpi-grid">
-        <div class="kpi-tile">
-          <span class="kpi-label" id="hkRunsLbl">Salvestatud sõite</span>
-          <span class="kpi-val cyan" id="hkRuns">0</span>
+      <!-- Right: Public 2:30 Timer + Team-Only Stats Card -->
+      <div class="tool-stack">
+        <div class="panel">
+          <div class="panel-head">
+            <h2 id="homeTimerTitle">Mängutaimer (2:30)</h2>
+          </div>
+          <div class="panel-body">
+            <div class="home-timer-row">
+              <span class="home-timer-val" id="homeTimerDisplay">02:30</span>
+              <div class="home-timer-btns">
+                <button class="btn btn-blue btn-sm" id="btnHomeStartTimer" type="button">Start</button>
+                <button class="btn btn-sm" id="btnHomeResetTimer" type="button">Lähtesta</button>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="kpi-tile">
-          <span class="kpi-label" id="hkAvgPtsLbl">Keskmine skoor</span>
-          <span class="kpi-val amber" id="hkAvgPts">0</span>
-        </div>
-        <div class="kpi-tile">
-          <span class="kpi-label" id="hkAvgPctLbl">Keskmine töötamise %</span>
-          <span class="kpi-val" id="hkAvgPct">0.0%</span>
-        </div>
-        <div class="kpi-tile">
-          <span class="kpi-label" id="hkCurrScoreLbl">Punktitabeli skoor</span>
-          <span class="kpi-val bio" id="hkCurrScore">0</span>
+
+        <div class="tool-card" data-go="stats" style="padding: 16px 18px;">
+          <h3 style="font-size: 15px; margin-bottom: 4px;">
+            <span id="cardStatsTitle">Meeskonna statistika</span>
+            <span class="team-badge" id="teamOnlyBadge">Ainult meeskonnale</span>
+          </h3>
+          <p id="cardStatsDesc" style="margin-bottom: 0; font-size: 13px;">Sõitude ajalugu, missioonide töökindlus ja CSV eksport meeskonna siseseks kasutamiseks.</p>
         </div>
       </div>
+    </div>
 
-      <div class="hub-cards">
-        <article class="hub-card card-scorer" data-go="scorer">
-          <div class="hub-card-tag" id="cardScorerTag">Skoorimine</div>
-          <h2 id="cardScorerTitle">Bioglow punktitabel</h2>
-          <p id="cardScorerDesc">Arvesta M01–M15 missioonid, varustuse kontroll ja täpsusžetoonid ning saada tulemus otse statistikasse.</p>
-          <button type="button" class="hub-cta" id="cardScorerCta">Ava punktitabel →</button>
-        </article>
-
-        <article class="hub-card card-stats" data-go="stats">
-          <div class="hub-card-tag" id="cardStatsTag">Treening ja andmed</div>
-          <h2 id="cardStatsTitle">Statistika &amp; Taimer</h2>
-          <p id="cardStatsDesc">2:30 taimer helisignaaliga, missioonide töökindlus, sõitude ajalugu, CSV eksport ja Firebase sünkroon.</p>
-          <button type="button" class="hub-cta" id="cardStatsCta">Ava statistika →</button>
-        </article>
+    <!-- Bottom: Public Mission Quick Reference -->
+    <div class="panel">
+      <div class="panel-head">
+        <h2 id="homeRefTitle">Missioonide kiirülevaade (klõpsa, et avada punktitabelis)</h2>
+      </div>
+      <div class="panel-body">
+        <div class="ref-grid" id="homeRefGrid"></div>
       </div>
     </div>
   </div>
 
-  <!-- VIEW 2: BIOGLOW SCORER (BIODIVERSITY GREEN) -->
+  <!-- VIEW 2: BIOGLOW SCORER -->
   <div class="view" id="view-scorer">
     <div class="scorer-shell">
       <aside class="scorer-aside">
         <div class="brand-row">
-          <div class="brand">
-            <h1 id="title">Bioglow punktitabel</h1>
-            <div class="eyebrow" id="eyebrow">Elurikkus // Telemeetria</div>
-          </div>
+          <h1 id="title">Bioglow punktitabel</h1>
+          <div class="scorer-sub" id="scorerSub">Missioonide arvestus</div>
         </div>
         <svg class="gauge" id="gauge" viewBox="-190 -190 380 380" aria-label="Punktid sektsioonide kaupa">
-          <circle class="ticks" r="102" />
-          <circle class="sweep" r="88" />
           <g id="arcs"></g>
           <text class="total" y="14" id="total">0</text>
           <text class="of" y="38" id="of"></text>
         </svg>
         <div class="aside-actions">
-          <button id="btnSendToStats" class="btn btn-bio" type="button">Saada statistikasse →</button>
+          <button id="btnSendToStats" class="btn btn-green" type="button">Saada statistikasse →</button>
           <button id="reset" class="btn" type="button">Uus mäng</button>
         </div>
       </aside>
@@ -969,7 +818,7 @@
     </div>
   </div>
 
-  <!-- VIEW 3: STATS & TIMER (TECH BLUE) -->
+  <!-- VIEW 3: STATS & TIMER -->
   <div class="view" id="view-stats">
     <div class="stats-toolbar">
       <div class="stats-toolbar-inner">
@@ -990,7 +839,7 @@
           <button id="btnExportHistory" class="btn btn-sm" type="button">Ajalugu CSV</button>
           <button id="btnExportMissions" class="btn btn-sm" type="button">Missioon % CSV</button>
           <button id="btnExportMonthly" class="btn btn-sm" type="button">Kuu CSV</button>
-          <button id="btnToggleRights" class="role-badge role-viewer" type="button">🔒 Vaataja (Logi sisse)</button>
+          <button id="btnToggleRights" class="role-badge role-viewer" type="button">Vaataja (Logi sisse)</button>
         </div>
       </div>
     </div>
@@ -998,7 +847,7 @@
     <div class="stats-main">
       <section class="card">
         <div class="card-header">
-          <span id="stMissionsHeader">MISSIOONID (M01 – M15)</span>
+          <span id="stMissionsHeader">Missioonid (M01–M15)</span>
           <button id="btnResetMissions" class="btn btn-sm" type="button">Tühjenda</button>
         </div>
         <div class="editing-banner" id="editingBanner">
@@ -1017,7 +866,7 @@
         </div>
 
         <div class="points-row">
-          <label for="pointsInput" id="stPtsLabel">2:30 Mängupunktid</label>
+          <label for="pointsInput" id="stPtsLabel">2:30 mängupunktid</label>
           <input type="number" id="pointsInput" min="0" max="999" inputmode="numeric" value="0" />
         </div>
 
@@ -1028,10 +877,10 @@
 
       <section class="right-col">
         <div class="stats-kpi-grid">
-          <div class="kpi-card"><div class="kpi-title" id="stKpiRunsLbl">SÕITE KOKKU</div><div class="kpi-value" id="kpiRuns">0</div></div>
-          <div class="kpi-card"><div class="kpi-title" id="stKpiAvgPtsLbl">KESKM. PUNKTID</div><div class="kpi-value" id="kpiAvgPts">0</div></div>
-          <div class="kpi-card"><div class="kpi-title" id="stKpiAvgPctLbl">KESKM. TÖÖTAMISE %</div><div class="kpi-value" id="kpiAvgPct">0.0%</div></div>
-          <div class="kpi-card"><div class="kpi-title" id="stKpiAvgPrecLbl">KESKM. TÄPSUS</div><div class="kpi-value" id="kpiAvgPrec">0.0</div></div>
+          <div class="kpi-card"><div class="kpi-title" id="stKpiRunsLbl">Sõite kokku</div><div class="kpi-value" id="kpiRuns">0</div></div>
+          <div class="kpi-card"><div class="kpi-title" id="stKpiAvgPtsLbl">Keskm. punktid</div><div class="kpi-value" id="kpiAvgPts">0</div></div>
+          <div class="kpi-card"><div class="kpi-title" id="stKpiAvgPctLbl">Keskm. %</div><div class="kpi-value" id="kpiAvgPct">0.0%</div></div>
+          <div class="kpi-card"><div class="kpi-title" id="stKpiAvgPrecLbl">Keskm. täpsus</div><div class="kpi-value" id="kpiAvgPrec">0.0</div></div>
         </div>
 
         <div class="card">
@@ -1043,7 +892,7 @@
 
           <div id="historyTab" class="tab-content active">
             <div class="table-wrap">
-              <table>
+              <table class="data-table">
                 <thead>
                   <tr>
                     <th>#</th>
@@ -1062,13 +911,13 @@
             <div class="table-actions">
               <button id="btnEditSelected" class="btn btn-amber btn-sm edit-only" type="button">Muuda valitut</button>
               <button id="btnDeleteSelected" class="btn btn-danger btn-sm edit-only" type="button">Kustuta valitu</button>
-              <button id="btnDeleteAll" class="btn btn-danger-dark btn-sm edit-only" type="button">Kustuta kõik</button>
+              <button id="btnDeleteAll" class="btn btn-danger btn-sm edit-only" type="button">Kustuta kõik</button>
             </div>
           </div>
 
           <div id="monthlyTab" class="tab-content">
             <div class="table-wrap">
-              <table>
+              <table class="data-table">
                 <thead>
                   <tr>
                     <th id="thMonth">Kuu</th>
@@ -1086,7 +935,7 @@
 
           <div id="missionTab" class="tab-content">
             <div class="table-wrap">
-              <table>
+              <table class="data-table">
                 <thead>
                   <tr>
                     <th id="thMission">Missioon</th>
@@ -1131,7 +980,7 @@
     </form>
   </div>
 
-  <!-- Generic Confirm Modal -->
+  <!-- Confirm Modal -->
   <div class="modal-backdrop" id="confirmModal">
     <div class="modal-card">
       <h2 id="confirmTitle">Kinnita tegevus</h2>
@@ -1143,7 +992,6 @@
     </div>
   </div>
 
-  <!-- Toast Container -->
   <div id="toastContainer"></div>
 
   <script type="module">
@@ -1157,19 +1005,13 @@
 
     const $ = s => document.querySelector(s);
     const NS = "http://www.w3.org/2000/svg";
-    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    // --- TOAST & CONFIRM ---
     function showToast(msg, type = "info") {
       const t = document.createElement("div");
       t.className = "toast" + (type === "warn" ? " warn" : type === "err" ? " err" : "");
       t.textContent = msg;
       $("#toastContainer").appendChild(t);
-      setTimeout(() => {
-        t.style.opacity = "0";
-        t.style.transition = "opacity 0.25s";
-        setTimeout(() => t.remove(), 260);
-      }, 3200);
+      setTimeout(() => { t.style.opacity = "0"; t.style.transition = "opacity 0.2s"; setTimeout(() => t.remove(), 220); }, 3000);
     }
 
     let confirmResolver = null;
@@ -1179,46 +1021,45 @@
       $("#confirmModal").classList.add("open");
       return new Promise(res => { confirmResolver = res; });
     }
-    $("#btnConfirmCancel").onclick = () => {
-      $("#confirmModal").classList.remove("open");
-      if (confirmResolver) confirmResolver(false);
-    };
-    $("#btnConfirmOk").onclick = () => {
-      $("#confirmModal").classList.remove("open");
-      if (confirmResolver) confirmResolver(true);
-    };
+    $("#btnConfirmCancel").onclick = () => { $("#confirmModal").classList.remove("open"); if (confirmResolver) confirmResolver(false); };
+    $("#btnConfirmOk").onclick = () => { $("#confirmModal").classList.remove("open"); if (confirmResolver) confirmResolver(true); };
 
-    // --- FULL BILINGUAL I18N ---
     const I18N = {
       et: {
-        docTitle: "FLL Robotimäng // Bioglow",
-        nav: { home: "Avaleht", scorer: "Punktitabel", stats: "Statistika & Taimer" },
+        docTitle: "FLL Robotimäng — Bioglow",
+        nav: { home: "Avaleht", scorer: "Punktitabel", stats: "Statistika" },
         home: {
-          eyebrow: "FLL Robotimäng",
-          title: "Meeskonna töölaud",
-          sub: "Punktitabel, 2:30 mängutaimer ja sõitude statistika ühes kohas.",
-          kRuns: "Salvestatud sõite",
-          kAvgPts: "Keskmine skoor",
-          kAvgPct: "Keskmine töötamise %",
-          kCurrScore: "Punktitabeli skoor",
-          cScorerTag: "Skoorimine",
+          title: "Bioglow punktitabel ja taimer",
+          sub: "Avalik skoorimistööriist ja 2:30 mängutaimer kõigile FLL meeskondadele.",
+          openScorer: "Ava punktitabel",
+          openStats: "Meeskonna statistika",
+          kMissions: "Missioonid",
+          kTime: "Mänguaeg",
+          kMax: "Maksimaalne skoor",
+          kHeight: "Stardiala kõrgus",
           cScorerTitle: "Bioglow punktitabel",
-          cScorerDesc: "Arvesta M01–M15 missioonid, varustuse kontroll ja täpsusžetoonid ning saada tulemus otse statistikasse.",
-          cScorerCta: "Ava punktitabel →",
-          cStatsTag: "Treening ja andmed",
-          cStatsTitle: "Statistika & Taimer",
-          cStatsDesc: "2:30 taimer helisignaaliga, missioonide töökindlus, sõitude ajalugu, CSV eksport ja Firebase sünkroon.",
-          cStatsCta: "Ava statistika →"
+          cScorerDesc: "Arvesta varustuse kontroll, kõik M01–M15 missioonid ja täpsusžetoonid. Töötab kohe ilma sisselogimiseta.",
+          cScorerMeta: pts => `Hetkeskoor: ${pts} p`,
+          cScorerBtn: "Alusta skoorimist",
+          timerTitle: "Mängutaimer (2:30)",
+          timerStart: "Start",
+          timerPause: "Paus",
+          timerResume: "Jätka",
+          timerReset: "Lähtesta",
+          cStatsTitle: "Meeskonna statistika",
+          teamOnly: "Ainult meeskonnale",
+          cStatsDesc: "Sõitude ajalugu, missioonide töökindlus ja CSV eksport meeskonna siseseks kasutamiseks.",
+          refTitle: "Missioonide kiirülevaade (klõpsa, et avada punktitabelis)"
         },
         scorer: {
           title: "Bioglow punktitabel",
-          eyebrow: "Elurikkus // Telemeetria",
+          sub: "Missioonide arvestus",
           gaugeAria: "Punktid sektsioonide kaupa",
           reset: "Uus mäng",
-          resetArm: "Klõpsa uuesti tühjendamiseks",
+          resetArm: "Klõpsa uuesti",
           send: "Saada statistikasse →",
           sentToast: (pts, tok) => `Saadetud: ${pts} p ja ${tok} žetooni`,
-          ofPoints: max => `${max} punktist`,
+          ofPoints: max => `/ ${max} p`,
           constraint: "Annab punkte ainult siis, kui ükski varustus ei puuduta mudelit",
           yn: ["ei", "jah"],
           root: ["ei", "osaliselt", "täielikult"],
@@ -1244,113 +1085,77 @@
           }
         },
         stats: {
-          timerStart: "Start 2:30",
-          timerPause: "Paus",
-          timerResume: "Jätka",
-          timerReset: "Lähtesta",
+          timerStart: "Start 2:30", timerPause: "Paus", timerResume: "Jätka", timerReset: "Lähtesta",
           timerDone: "Aeg läbi! 2:30 mängutaimer lõppes.",
           summary: (ok, half, fail, pct, pts) => `Toimis: ${ok} • Pooleldi: ${half} • Ei: ${fail} • ${pct}% • ${pts} p`,
           mobileBadge: (pct, pts) => `${pct}% • ${pts} p`,
-          syncConnecting: "Ühendan pilvega...",
-          syncSynced: n => `Pilvega sünkroonitud (${n})`,
-          syncOffline: "Võrguühenduseta (kohalik mälu)",
-          syncUpdating: "Uuendan...",
-          syncSaving: "Salvestan...",
-          csvHistory: "Ajalugu CSV",
-          csvMission: "Missioon % CSV",
-          csvMonthly: "Kuu CSV",
-          roleViewer: "🔒 Vaataja (Logi sisse)",
-          roleEditor: "🔓 Toimetaja (Logi välja)",
-          missionsHeader: "MISSIOONID (M01 – M15)",
-          clear: "Tühjenda",
-          cancel: "Tühista",
+          syncConnecting: "Ühendan pilvega...", syncSynced: n => `Pilvega sünkroonitud (${n})`,
+          syncOffline: "Võrguühenduseta (kohalik mälu)", syncUpdating: "Uuendan...", syncSaving: "Salvestan...",
+          csvHistory: "Ajalugu CSV", csvMission: "Missioon % CSV", csvMonthly: "Kuu CSV",
+          roleViewer: "Vaataja (Logi sisse)", roleEditor: "Toimetaja (Logi välja)",
+          missionsHeader: "Missioonid (M01–M15)", clear: "Tühjenda", cancel: "Tühista",
           editing: (run, ts) => `Muudan sõitu #${run} (${ts})`,
-          pillFail: "Ei",
-          pillHalf: "Pooleldi",
-          pillOk: "Toimis",
-          precLabel: "Täpsusžetoonid",
-          ptsLabel: "2:30 Mängupunktid",
-          saveSignIn: "Salvestamiseks logi sisse",
-          saveSignInShort: "Logi sisse",
-          saveRun: "Salvesta sõit",
-          updateRun: "Uuenda sõitu",
-          kpiRuns: "SÕITE KOKKU",
-          kpiAvgPts: "KESKM. PUNKTID",
-          kpiAvgPct: "KESKM. TÖÖTAMISE %",
-          kpiAvgPrec: "KESKM. TÄPSUS",
-          tabHistory: "Sõitude ajalugu",
-          tabMonthly: "Kuu statistika",
-          tabMission: "Missioonide %",
-          thDate: "Kuupäev ja aeg",
-          thPoints: "Punktid",
-          thDone: "Toimis",
-          thHalf: "Pooleldi",
-          thFail: "Ei",
-          thPrec: "Täpsus",
-          thMonth: "Kuu",
-          thRuns: "Sõidud",
-          thAvgPts: "Keskm. punktid",
-          thBestPts: "Parim tulemus",
-          thAvgPct: "Keskm. %",
-          thAvgPrec: "Keskm. täpsus",
-          thMission: "Missioon",
-          thMPct: "Töötamise %",
-          editSelected: "Muuda valitut",
-          deleteSelected: "Kustuta valitu",
-          deleteAll: "Kustuta kõik",
+          pillFail: "Ei", pillHalf: "Pooleldi", pillOk: "Toimis",
+          precLabel: "Täpsusžetoonid", ptsLabel: "2:30 mängupunktid",
+          saveSignIn: "Salvestamiseks logi sisse", saveSignInShort: "Logi sisse",
+          saveRun: "Salvesta sõit", updateRun: "Uuenda sõitu",
+          kpiRuns: "Sõite kokku", kpiAvgPts: "Keskm. punktid", kpiAvgPct: "Keskm. %", kpiAvgPrec: "Keskm. täpsus",
+          tabHistory: "Sõitude ajalugu", tabMonthly: "Kuu statistika", tabMission: "Missioonide %",
+          thDate: "Kuupäev ja aeg", thPoints: "Punktid", thDone: "Toimis", thHalf: "Pooleldi", thFail: "Ei", thPrec: "Täpsus",
+          thMonth: "Kuu", thRuns: "Sõidud", thAvgPts: "Keskm. punktid", thBestPts: "Parim tulemus", thAvgPct: "Keskm. %", thAvgPrec: "Keskm. täpsus",
+          thMission: "Missioon", thMPct: "Töötamise %",
+          editSelected: "Muuda valitut", deleteSelected: "Kustuta valitu", deleteAll: "Kustuta kõik",
           unknownMonth: "Teadmata",
           loginTitle: "Toimetaja sisselogimine",
           loginDesc: "Logi sisse meeskonna Firebase kontoga, et sõite salvestada, muuta või kustutada.",
-          loginEmail: "E-post",
-          loginPass: "Parool",
-          loginSubmit: "Logi sisse",
-          loginBusy: "Login sisse...",
-          loginOffline: "Firebase autentimine pole võrguühenduseta saadaval.",
-          loginErr: "Vale e-post või parool.",
+          loginEmail: "E-post", loginPass: "Parool", loginSubmit: "Logi sisse", loginBusy: "Login sisse...",
+          loginOffline: "Firebase autentimine pole võrguühenduseta saadaval.", loginErr: "Vale e-post või parool.",
           toastNoHistory: "Allalaadimiseks pole veel ühtegi sõitu.",
           toastSelectRow: "Vali esmalt rida sõitude ajaloost.",
           toastNoRunsDel: "Pole ühtegi sõitu, mida kustutada.",
-          toastSaved: "Sõit salvestatud!",
-          toastUpdated: "Sõit uuendatud!",
-          toastDeleted: n => `Sõit #${n} kustutatud.`,
-          toastAllDeleted: "Kõik sõidud kustutatud.",
+          toastSaved: "Sõit salvestatud!", toastUpdated: "Sõit uuendatud!",
+          toastDeleted: n => `Sõit #${n} kustutatud.`, toastAllDeleted: "Kõik sõidud kustutatud.",
           toastPermErr: "Õigus puudub või võrguviga. Veendu, et oled sisse logitud.",
-          confirmDelTitle: "Kustuta sõit",
-          confirmDelMsg: n => `Kas soovid kustutada sõidu #${n}?`,
-          confirmDelAllTitle: "Kustuta kõik sõidud",
-          confirmDelAllMsg: n => `Kas soovid kustutada KÕIK ${n} sõitu? Seda ei saa tagasi võtta.`,
+          confirmDelTitle: "Kustuta sõit", confirmDelMsg: n => `Kas soovid kustutada sõidu #${n}?`,
+          confirmDelAllTitle: "Kustuta kõik sõidud", confirmDelAllMsg: n => `Kas soovid kustutada KÕIK ${n} sõitu? Seda ei saa tagasi võtta.`,
           confirmOk: "Kinnita"
         }
       },
       en: {
-        docTitle: "FLL Robot Game // Bioglow",
-        nav: { home: "Home", scorer: "Scorer", stats: "Stats & Timer" },
+        docTitle: "FLL Robot Game — Bioglow",
+        nav: { home: "Home", scorer: "Scorer", stats: "Stats" },
         home: {
-          eyebrow: "FLL Robot Game",
-          title: "Team Dashboard",
-          sub: "Scorer, 2:30 match timer, and run statistics in one place.",
-          kRuns: "Logged Runs",
-          kAvgPts: "Average Score",
-          kAvgPct: "Avg Success %",
-          kCurrScore: "Scorer Total",
-          cScorerTag: "Scoring",
+          title: "Bioglow Scorer & Timer",
+          sub: "Public scoring tool and 2:30 match timer for any FLL team.",
+          openScorer: "Open Scorer",
+          openStats: "Team Stats",
+          kMissions: "Missions",
+          kTime: "Match Time",
+          kMax: "Max Score",
+          kHeight: "Launch Height",
           cScorerTitle: "Bioglow Scorer",
-          cScorerDesc: "Score M01–M15 missions, equipment inspection, and precision tokens, then send the result directly to Stats.",
-          cScorerCta: "Open Scorer →",
-          cStatsTag: "Practice & Data",
-          cStatsTitle: "Stats & Timer",
-          cStatsDesc: "2:30 timer with audio alert, mission reliability, run history, CSV export, and Firebase sync.",
-          cStatsCta: "Open Stats →"
+          cScorerDesc: "Score equipment inspection, all M01–M15 missions, and precision tokens. Works immediately with no login.",
+          cScorerMeta: pts => `Current score: ${pts} pts`,
+          cScorerBtn: "Start Scoring",
+          timerTitle: "Match Timer (2:30)",
+          timerStart: "Start",
+          timerPause: "Pause",
+          timerResume: "Resume",
+          timerReset: "Reset",
+          cStatsTitle: "Team Statistics",
+          teamOnly: "Team only",
+          cStatsDesc: "Run history, mission reliability, and CSV export for internal team tracking.",
+          refTitle: "Mission Quick Reference (click to jump to scorer)"
         },
         scorer: {
           title: "Bioglow Scorer",
-          eyebrow: "Biodiversity // Telemetry",
+          sub: "Mission scoring",
           gaugeAria: "Score by section",
           reset: "New match",
-          resetArm: "Click again to clear",
+          resetArm: "Click again",
           send: "Send to Stats →",
           sentToast: (pts, tok) => `Sent: ${pts} pts and ${tok} tokens`,
-          ofPoints: max => `of ${max} points`,
+          ofPoints: max => `/ ${max} pts`,
           constraint: "Scores only if no equipment is touching the model",
           yn: ["no", "yes"],
           root: ["no", "partially", "completely"],
@@ -1376,81 +1181,39 @@
           }
         },
         stats: {
-          timerStart: "Start 2:30",
-          timerPause: "Pause",
-          timerResume: "Resume",
-          timerReset: "Reset",
+          timerStart: "Start 2:30", timerPause: "Pause", timerResume: "Resume", timerReset: "Reset",
           timerDone: "Time's Up! The 2:30 match timer has ended.",
           summary: (ok, half, fail, pct, pts) => `Done: ${ok} • Partial: ${half} • Fail: ${fail} • ${pct}% • ${pts} pts`,
           mobileBadge: (pct, pts) => `${pct}% • ${pts} pts`,
-          syncConnecting: "Connecting to cloud...",
-          syncSynced: n => `Cloud synced (${n})`,
-          syncOffline: "Offline mode (local)",
-          syncUpdating: "Updating...",
-          syncSaving: "Saving...",
-          csvHistory: "History CSV",
-          csvMission: "Mission % CSV",
-          csvMonthly: "Monthly CSV",
-          roleViewer: "🔒 Viewer (Sign in)",
-          roleEditor: "🔓 Editor (Sign out)",
-          missionsHeader: "MISSIONS (M01 – M15)",
-          clear: "Clear",
-          cancel: "Cancel",
+          syncConnecting: "Connecting to cloud...", syncSynced: n => `Cloud synced (${n})`,
+          syncOffline: "Offline mode (local)", syncUpdating: "Updating...", syncSaving: "Saving...",
+          csvHistory: "History CSV", csvMission: "Mission % CSV", csvMonthly: "Monthly CSV",
+          roleViewer: "Viewer (Sign in)", roleEditor: "Editor (Sign out)",
+          missionsHeader: "Missions (M01–M15)", clear: "Clear", cancel: "Cancel",
           editing: (run, ts) => `Editing Run #${run} (${ts})`,
-          pillFail: "Fail",
-          pillHalf: "Partial",
-          pillOk: "Done",
-          precLabel: "Precision Tokens",
-          ptsLabel: "2:30 Match Points",
-          saveSignIn: "Sign in to Save",
-          saveSignInShort: "Sign in",
-          saveRun: "Save Run",
-          updateRun: "Update Run",
-          kpiRuns: "TOTAL RUNS",
-          kpiAvgPts: "AVG POINTS",
-          kpiAvgPct: "AVG SUCCESS %",
-          kpiAvgPrec: "AVG PRECISION",
-          tabHistory: "Run History",
-          tabMonthly: "Monthly Stats",
-          tabMission: "Per-Mission %",
-          thDate: "Date & Time",
-          thPoints: "Points",
-          thDone: "Done",
-          thHalf: "Partial",
-          thFail: "Fail",
-          thPrec: "Prec",
-          thMonth: "Month",
-          thRuns: "Runs",
-          thAvgPts: "Avg Points",
-          thBestPts: "Best Points",
-          thAvgPct: "Avg %",
-          thAvgPrec: "Avg Prec",
-          thMission: "Mission",
-          thMPct: "Success %",
-          editSelected: "Edit Selected",
-          deleteSelected: "Delete Selected",
-          deleteAll: "Delete All",
+          pillFail: "Fail", pillHalf: "Partial", pillOk: "Done",
+          precLabel: "Precision Tokens", ptsLabel: "2:30 Match Points",
+          saveSignIn: "Sign in to Save", saveSignInShort: "Sign in",
+          saveRun: "Save Run", updateRun: "Update Run",
+          kpiRuns: "Total Runs", kpiAvgPts: "Avg Points", kpiAvgPct: "Avg %", kpiAvgPrec: "Avg Precision",
+          tabHistory: "Run History", tabMonthly: "Monthly Stats", tabMission: "Per-Mission %",
+          thDate: "Date & Time", thPoints: "Points", thDone: "Done", thHalf: "Partial", thFail: "Fail", thPrec: "Prec",
+          thMonth: "Month", thRuns: "Runs", thAvgPts: "Avg Points", thBestPts: "Best Points", thAvgPct: "Avg %", thAvgPrec: "Avg Prec",
+          thMission: "Mission", thMPct: "Success %",
+          editSelected: "Edit Selected", deleteSelected: "Delete Selected", deleteAll: "Delete All",
           unknownMonth: "Unknown",
           loginTitle: "Editor Sign In",
           loginDesc: "Sign in with your team Firebase account to save, edit, or delete runs.",
-          loginEmail: "Email",
-          loginPass: "Password",
-          loginSubmit: "Sign In",
-          loginBusy: "Signing in...",
-          loginOffline: "Firebase Auth is unavailable offline.",
-          loginErr: "Invalid email or password.",
+          loginEmail: "Email", loginPass: "Password", loginSubmit: "Sign In", loginBusy: "Signing in...",
+          loginOffline: "Firebase Auth is unavailable offline.", loginErr: "Invalid email or password.",
           toastNoHistory: "No run history to download yet.",
           toastSelectRow: "Tap a row in Run History to select it first.",
           toastNoRunsDel: "No runs to delete.",
-          toastSaved: "Run saved!",
-          toastUpdated: "Run updated!",
-          toastDeleted: n => `Run #${n} deleted.`,
-          toastAllDeleted: "All runs deleted.",
+          toastSaved: "Run saved!", toastUpdated: "Run updated!",
+          toastDeleted: n => `Run #${n} deleted.`, toastAllDeleted: "All runs deleted.",
           toastPermErr: "Permission denied or network error. Make sure you are signed in.",
-          confirmDelTitle: "Delete Run",
-          confirmDelMsg: n => `Delete Run #${n}?`,
-          confirmDelAllTitle: "Delete All Runs",
-          confirmDelAllMsg: n => `Delete ALL ${n} runs? This cannot be undone.`,
+          confirmDelTitle: "Delete Run", confirmDelMsg: n => `Delete Run #${n}?`,
+          confirmDelAllTitle: "Delete All Runs", confirmDelAllMsg: n => `Delete ALL ${n} runs? This cannot be undone.`,
           confirmOk: "Confirm"
         }
       }
@@ -1459,25 +1222,33 @@
     let lang = localStorage.getItem("bioglow_lang") === "en" ? "en" : "et";
     let activeView = "home";
 
-    // --- VIEW ROUTING ---
-    function switchView(name) {
+    function switchView(name, jumpMissionId = null) {
       activeView = name;
       document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
       $("#view-" + name).classList.add("active");
       document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.go === name));
       document.body.classList.toggle("view-scorer-active", name === "scorer");
-      document.body.classList.toggle("theme-home", name === "home");
       document.body.classList.toggle("theme-scorer", name === "scorer");
-      document.body.classList.toggle("theme-stats", name === "stats");
-      if (name === "scorer" && state) requestAnimationFrame(() => paint(state, true));
-      if (name === "home") updateHomeKPIs();
+      if (name === "scorer" && state) {
+        requestAnimationFrame(() => {
+          paint(state);
+          if (jumpMissionId) {
+            const c = $("#s-" + jumpMissionId);
+            if (c) {
+              c.scrollIntoView({ block: "center" });
+              c.classList.remove("ping"); void c.offsetWidth; c.classList.add("ping");
+            }
+          }
+        });
+      }
+      if (name === "home") renderHome();
       window.scrollTo({ top: 0 });
     }
     document.querySelectorAll("[data-go]").forEach(el => {
       el.addEventListener("click", () => switchView(el.dataset.go));
     });
 
-    // --- SCORER STATE & LOGIC ---
+    // --- SCORER LOGIC ---
     const TOKEN_POINTS = [0, 10, 15, 25, 35, 50, 50];
     const DOCK_KEYS = ["mine", "city", "farm"];
     const DOCK_GOAL = { mine: "canopy", city: "skylight", farm: "compost" };
@@ -1501,9 +1272,7 @@
       { id: "PT", constraint: false, questions: [{ key: "tokens", type: 6 }] }
     ];
 
-    function getChoices(type) {
-      return typeof type === "number" ? [...Array(type + 1).keys()] : I18N[lang].scorer[type];
-    }
+    function getChoices(type) { return typeof type === "number" ? [...Array(type + 1).keys()] : I18N[lang].scorer[type]; }
     function score(a) {
       const g = key => Number(a[key] ?? 0) | 0;
       const drone = g("drone"), flag = g("flag"), habitat = g("habitat");
@@ -1511,21 +1280,12 @@
       const goal = a.dock !== null && a.dock !== undefined ? DOCK_GOAL[DOCK_KEYS[g("dock")]] : null;
       const mycelium = g("mycelium"), station = g("station");
       return {
-        EI: 20 * g("inspect"),
-        M01: drone * (20 + 10 * g("lidar")),
-        M02: 10 * g("seeds"),
-        M03: flag * (20 + 10 * g("rock")),
-        M04: (leaves ? 10 : 0) + (leaves === 2 && g("katydid") ? 20 : 0),
-        M05: [0, 10, 20][g("root")],
-        M06: 10 * g("fragments") * g("ant"),
-        M07: mycelium * (20 + 10 * g("links")),
-        M08: 30 * g("vine"),
-        M09: 10 * (g("platform") + g("camera") + g("treeseed")),
-        M10: 10 * (g("spider") + g("snail")),
-        M11: 20 * g("cover"),
-        M12: 20 * g("cane") + 10 * g("tie"),
-        M13: 30 * g("keystone"),
-        M14: 5 * station + 5 * Math.min(g("station_mat"), station),
+        EI: 20 * g("inspect"), M01: drone * (20 + 10 * g("lidar")), M02: 10 * g("seeds"),
+        M03: flag * (20 + 10 * g("rock")), M04: (leaves ? 10 : 0) + (leaves === 2 && g("katydid") ? 20 : 0),
+        M05: [0, 10, 20][g("root")], M06: 10 * g("fragments") * g("ant"), M07: mycelium * (20 + 10 * g("links")),
+        M08: 30 * g("vine"), M09: 10 * (g("platform") + g("camera") + g("treeseed")),
+        M10: 10 * (g("spider") + g("snail")), M11: 20 * g("cover"), M12: 20 * g("cane") + 10 * g("tie"),
+        M13: 30 * g("keystone"), M14: 5 * station + 5 * Math.min(g("station_mat"), station),
         M15: 10 * (g("canopy") + g("skylight") + g("compost") + (goal ? g(goal) : 0)),
         PT: TOKEN_POINTS[g("tokens")]
       };
@@ -1554,14 +1314,13 @@
       return { answers: clean, enabled, points, total: Object.values(points).reduce((a, b) => a + b, 0), max: getMaxima() };
     }
 
-    let state, shown = 0, answers = {}, armed, raf;
+    let state, answers = {}, armed;
     function el(tag, props = {}, parent) { const n = document.createElement(tag); Object.assign(n, props); parent && parent.append(n); return n; }
     function svgEl(tag, attrs, parent) { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); parent.append(n); return n; }
 
     function buildScorer() {
       const t = I18N[lang].scorer;
-      $("#arcs").innerHTML = "";
-      $("#list").innerHTML = "";
+      $("#arcs").innerHTML = ""; $("#list").innerHTML = "";
       SCHEMA.forEach((s, i) => {
         const sText = t.sections[s.id];
         const step = 360 / SCHEMA.length, a0 = (i - .5) * step + 3.5, a1 = (i + .5) * step - 3.5;
@@ -1576,42 +1335,33 @@
         svgEl("text", { class: "tag", x, y }, $("#arcs")).textContent = s.id.replace(/^M0?/, "");
 
         const card = el("section", { id: "s-" + s.id }, $("#list"));
-        const head = el("header", {}, card);
-        const h = el("h2", {}, head);
+        const head = el("header", {}, card), h = el("h2", {}, head);
         if (s.id.startsWith("M")) el("small", { textContent: s.id }, h);
-        h.append(sText.name);
-        el("span", { className: "pts", id: "v-" + s.id }, head);
+        h.append(sText.name); el("span", { className: "pts", id: "v-" + s.id }, head);
         if (s.constraint) el("div", { className: "note", textContent: t.constraint }, card);
         s.questions.forEach(q => {
           const qText = sText.q[q.key];
           const row = el("div", { className: "q", id: "q-" + q.key }, card);
           el("p", { textContent: qText }, row);
           const seg = el("div", { className: "seg", role: "group" }, row);
-          seg.setAttribute("aria-label", qText);
-          el("i", { className: "blob" }, seg);
+          seg.setAttribute("aria-label", qText); el("i", { className: "blob" }, seg);
           getChoices(q.type).forEach((name, v) => el("button", { textContent: name, type: "button", onclick: () => { answers[q.key] = v; refreshScorer(); } }, seg));
         });
       });
     }
 
-    function refreshScorer(skipPulse = false) {
-      const prev = state;
-      state = computeState(answers);
-      paint(prev, skipPulse);
-      updateHomeKPIs();
-    }
-
-    function paint(prev, skipPulse = false) {
+    function refreshScorer() { state = computeState(answers); paint(state); renderHome(); }
+    function paint(stObj) {
       const t = I18N[lang].scorer;
       for (const s of SCHEMA) {
-        const n = state.points[s.id], max = state.max[s.id], f = n / max, v = $("#v-" + s.id), arc = $("#a-" + s.id);
-        v.textContent = n + " / " + max;
-        if (!skipPulse && prev && prev.points[s.id] !== n) { v.classList.remove("pop"); void v.offsetWidth; v.classList.add("pop"); }
+        const n = stObj.points[s.id], max = stObj.max[s.id], f = n / max;
+        $("#v-" + s.id).textContent = `${n} / ${max}`;
         $("#s-" + s.id).classList.toggle("lit", n > 0);
+        const arc = $("#a-" + s.id);
         arc.setAttribute("stroke-dasharray", `${100 * f} 100`);
         arc.classList.toggle("full", f === 1);
         for (const q of s.questions) {
-          const row = $("#q-" + q.key), on = state.enabled[q.key], val = state.answers[q.key];
+          const row = $("#q-" + q.key), on = stObj.enabled[q.key], val = stObj.answers[q.key];
           row.classList.toggle("off", !on);
           const blob = row.querySelector(".blob");
           row.querySelectorAll("button").forEach((b, i) => {
@@ -1623,17 +1373,8 @@
           blob.style.opacity = on && val !== null ? 1 : 0;
         }
       }
-      $("#of").textContent = t.ofPoints(Object.values(state.max).reduce((a, b) => a + b, 0));
-      if (!skipPulse && prev && state.total > prev.total) pulse();
-      cancelAnimationFrame(raf);
-      const from = shown, to = state.total, t0 = performance.now();
-      const step = now => {
-        const k = calm ? 1 : Math.min(1, Math.max(0, (now - t0) / 600));
-        shown = Math.round(from + (to - from) * (1 - (1 - k) ** 3));
-        $("#total").textContent = shown;
-        if (k < 1) raf = requestAnimationFrame(step);
-      };
-      step(t0);
+      $("#total").textContent = stObj.total;
+      $("#of").textContent = t.ofPoints(Object.values(stObj.max).reduce((a, b) => a + b, 0));
     }
 
     $("#reset").onclick = e => {
@@ -1642,6 +1383,28 @@
       if (!armed) { b.classList.add("arm"); b.textContent = t.resetArm; armed = setTimeout(off, 3000); return; }
       off(); answers = {}; refreshScorer(); $("#list").scrollTop = 0;
     };
+
+    // --- PUBLIC HOMEPAGE RENDER (NO PRIVATE STATS) ---
+    function renderHome() {
+      const h = I18N[lang].home;
+      const sc = I18N[lang].scorer;
+      const maxima = getMaxima();
+      const maxTotal = Object.values(maxima).reduce((a, b) => a + b, 0);
+
+      $("#hkMaxScore").textContent = maxTotal;
+      $("#cardScorerMeta").textContent = h.cScorerMeta(state ? state.total : 0);
+
+      const grid = $("#homeRefGrid");
+      grid.innerHTML = "";
+      SCHEMA.forEach(s => {
+        const item = el("button", { type: "button", className: "ref-item" }, grid);
+        const left = el("div", { className: "ref-left" }, item);
+        el("span", { className: "ref-id", textContent: s.id }, left);
+        el("span", { className: "ref-name", textContent: sc.sections[s.id].name }, left);
+        el("span", { className: "ref-max", textContent: `${maxima[s.id]} p` }, item);
+        item.onclick = () => switchView("scorer", s.id);
+      });
+    }
 
     // --- STATS & TIMER STATE ---
     const LOCAL_KEY = "fll_statistika_local_backup";
@@ -1652,51 +1415,45 @@
     let lastSyncState = "connecting";
 
     $("#btnSendToStats").onclick = () => {
-      points = state.total;
-      precision = state.answers.tokens;
-      $("#pointsInput").value = points;
-      $("#precisionVal").textContent = precision;
-      updateCurrentSummary();
-      switchView("stats");
+      points = state.total; precision = state.answers.tokens;
+      $("#pointsInput").value = points; $("#precisionVal").textContent = precision;
+      updateCurrentSummary(); switchView("stats");
       showToast(I18N[lang].scorer.sentToast(points, precision));
     };
 
-    // --- APPLY LANGUAGE ---
     function applyLangUI() {
-      const t = I18N[lang];
+      const t = I18N[lang], h = t.home, sc = t.scorer, st = t.stats;
       document.documentElement.lang = lang;
       document.title = t.docTitle;
       $("#navHome").textContent = t.nav.home;
       $("#navScorer").textContent = t.nav.scorer;
       $("#navStats").textContent = t.nav.stats;
 
-      // Home
-      $("#homeEyebrow").textContent = t.home.eyebrow;
-      $("#homeTitle").textContent = t.home.title;
-      $("#homeSub").textContent = t.home.sub;
-      $("#hkRunsLbl").textContent = t.home.kRuns;
-      $("#hkAvgPtsLbl").textContent = t.home.kAvgPts;
-      $("#hkAvgPctLbl").textContent = t.home.kAvgPct;
-      $("#hkCurrScoreLbl").textContent = t.home.kCurrScore;
-      $("#cardScorerTag").textContent = t.home.cScorerTag;
-      $("#cardScorerTitle").textContent = t.home.cScorerTitle;
-      $("#cardScorerDesc").textContent = t.home.cScorerDesc;
-      $("#cardScorerCta").textContent = t.home.cScorerCta;
-      $("#cardStatsTag").textContent = t.home.cStatsTag;
-      $("#cardStatsTitle").textContent = t.home.cStatsTitle;
-      $("#cardStatsDesc").textContent = t.home.cStatsDesc;
-      $("#cardStatsCta").textContent = t.home.cStatsCta;
+      $("#homeTitle").textContent = h.title;
+      $("#homeSub").textContent = h.sub;
+      $("#btnHomeOpenScorer").textContent = h.openScorer;
+      $("#btnHomeOpenStats").textContent = h.openStats;
+      $("#hkMissionsLbl").textContent = h.kMissions;
+      $("#hkTimeLbl").textContent = h.kTime;
+      $("#hkMaxLbl").textContent = h.kMax;
+      $("#hkHeightLbl").textContent = h.kHeight;
+      $("#cardScorerTitle").textContent = h.cScorerTitle;
+      $("#cardScorerDesc").textContent = h.cScorerDesc;
+      $("#cardScorerBtn").textContent = h.cScorerBtn;
+      $("#homeTimerTitle").textContent = h.timerTitle;
+      $("#btnHomeResetTimer").textContent = h.timerReset;
+      $("#cardStatsTitle").textContent = h.cStatsTitle;
+      $("#teamOnlyBadge").textContent = h.teamOnly;
+      $("#cardStatsDesc").textContent = h.cStatsDesc;
+      $("#homeRefTitle").textContent = h.refTitle;
 
-      // Scorer
-      $("#title").textContent = t.scorer.title;
-      $("#eyebrow").textContent = t.scorer.eyebrow;
-      $("#gauge").setAttribute("aria-label", t.scorer.gaugeAria);
-      $("#reset").textContent = armed ? t.scorer.resetArm : t.scorer.reset;
-      $("#btnSendToStats").textContent = t.scorer.send;
+      $("#title").textContent = sc.title;
+      $("#scorerSub").textContent = sc.sub;
+      $("#gauge").setAttribute("aria-label", sc.gaugeAria);
+      $("#reset").textContent = armed ? sc.resetArm : sc.reset;
+      $("#btnSendToStats").textContent = sc.send;
 
-      // Stats
-      const st = t.stats;
-      $("#btnStartTimer").textContent = timerInterval ? st.timerPause : (timeLeft < 150 && timeLeft > 0 ? st.timerResume : st.timerStart);
+      syncTimerButtons();
       $("#btnResetTimer").textContent = st.timerReset;
       $("#btnExportHistory").textContent = st.csvHistory;
       $("#btnExportMissions").textContent = st.csvMission;
@@ -1713,158 +1470,55 @@
       $("#tabBtnHistory").textContent = st.tabHistory;
       $("#tabBtnMonthly").textContent = st.tabMonthly;
       $("#tabBtnMission").textContent = st.tabMission;
-      $("#thDate").textContent = st.thDate;
-      $("#thPoints").textContent = st.thPoints;
-      $("#thDone").textContent = st.thDone;
-      $("#thHalf").textContent = st.thHalf;
-      $("#thFail").textContent = st.thFail;
-      $("#thPrec").textContent = st.thPrec;
-      $("#thMonth").textContent = st.thMonth;
-      $("#thRuns").textContent = st.thRuns;
-      $("#thAvgPts").textContent = st.thAvgPts;
-      $("#thBestPts").textContent = st.thBestPts;
-      $("#thAvgPct").textContent = st.thAvgPct;
-      $("#thAvgPrec").textContent = st.thAvgPrec;
-      $("#thMission").textContent = st.thMission;
-      $("#thMDone").textContent = st.thDone;
-      $("#thMHalf").textContent = st.thHalf;
-      $("#thMFail").textContent = st.thFail;
-      $("#thMPct").textContent = st.thMPct;
+      $("#thDate").textContent = st.thDate; $("#thPoints").textContent = st.thPoints;
+      $("#thDone").textContent = st.thDone; $("#thHalf").textContent = st.thHalf;
+      $("#thFail").textContent = st.thFail; $("#thPrec").textContent = st.thPrec;
+      $("#thMonth").textContent = st.thMonth; $("#thRuns").textContent = st.thRuns;
+      $("#thAvgPts").textContent = st.thAvgPts; $("#thBestPts").textContent = st.thBestPts;
+      $("#thAvgPct").textContent = st.thAvgPct; $("#thAvgPrec").textContent = st.thAvgPrec;
+      $("#thMission").textContent = st.thMission; $("#thMDone").textContent = st.thDone;
+      $("#thMHalf").textContent = st.thHalf; $("#thMFail").textContent = st.thFail; $("#thMPct").textContent = st.thMPct;
       $("#btnEditSelected").textContent = st.editSelected;
       $("#btnDeleteSelected").textContent = st.deleteSelected;
       $("#btnDeleteAll").textContent = st.deleteAll;
 
-      // Modals
-      $("#loginTitle").textContent = st.loginTitle;
-      $("#loginDesc").textContent = st.loginDesc;
-      $("#loginEmailLbl").textContent = st.loginEmail;
-      $("#loginPassLbl").textContent = st.loginPass;
-      $("#btnCancelLogin").textContent = st.cancel;
-      $("#btnSubmitLogin").textContent = st.loginSubmit;
-      $("#btnConfirmCancel").textContent = st.cancel;
-      $("#btnConfirmOk").textContent = st.confirmOk;
+      $("#loginTitle").textContent = st.loginTitle; $("#loginDesc").textContent = st.loginDesc;
+      $("#loginEmailLbl").textContent = st.loginEmail; $("#loginPassLbl").textContent = st.loginPass;
+      $("#btnCancelLogin").textContent = st.cancel; $("#btnSubmitLogin").textContent = st.loginSubmit;
+      $("#btnConfirmCancel").textContent = st.cancel; $("#btnConfirmOk").textContent = st.confirmOk;
 
       document.querySelectorAll(".lang-switch button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
-      renderSyncStatus();
-      applyRightsUI();
-      buildMissionsUI();
-      updateCurrentSummary();
-      renderTablesAndKPIs();
+      renderSyncStatus(); applyRightsUI(); buildMissionsUI(); updateCurrentSummary(); renderTablesAndKPIs(); renderHome();
     }
 
     function renderSyncStatus() {
-      const st = I18N[lang].stats;
-      const elSync = $("#syncStatus");
-      if (lastSyncState === "synced") {
-        elSync.textContent = st.syncSynced(history.length);
-        elSync.style.color = "#2ef29f";
-      } else if (lastSyncState === "offline") {
-        elSync.textContent = st.syncOffline;
-        elSync.style.color = "#ffb547";
-      } else {
-        elSync.textContent = st.syncConnecting;
-        elSync.style.color = "var(--dim)";
-      }
+      const st = I18N[lang].stats, elSync = $("#syncStatus");
+      if (lastSyncState === "synced") { elSync.textContent = st.syncSynced(history.length); elSync.style.color = "#34d399"; }
+      else if (lastSyncState === "offline") { elSync.textContent = st.syncOffline; elSync.style.color = "#fbbf24"; }
+      else { elSync.textContent = st.syncConnecting; elSync.style.color = "var(--muted)"; }
     }
 
     document.querySelectorAll(".lang-switch button").forEach(b => {
       b.onclick = () => {
         const next = b.dataset.lang;
         if (next === lang || !I18N[next]) return;
-        lang = next;
-        localStorage.setItem("bioglow_lang", lang);
-        applyLangUI();
-        buildScorer();
-        refreshScorer(true);
+        lang = next; localStorage.setItem("bioglow_lang", lang);
+        applyLangUI(); buildScorer(); refreshScorer();
       };
     });
 
-    // --- VIEW-AWARE ANIMATED CANVAS ---
-    const sky = $("#sky"), ctx = sky.getContext("2d"), G = 48;
-    const runs = Array.from({ length: 12 }, (_, i) => ({
-      across: i % 2, lane: Math.random(), pos: Math.random(),
-      speed: 0.00005 + Math.random() * 0.00011,
-      alt: i % 3 === 0
-    }));
-    const spores = Array.from({ length: 34 }, (_, i) => ({
-      x: Math.random(), y: Math.random(), r: 1.2 + Math.random() * 2.4,
-      vx: (Math.random() - 0.5) * 0.000018, vy: -0.000012 - Math.random() * 0.000024,
-      phase: Math.random() * Math.PI * 2,
-      kind: i % 4 === 0 ? 1 : (i % 5 === 0 ? 2 : 0)
-    }));
-    let flash = 0, lastT = 0;
-    function pulse() { flash = 1; }
-    function sizeCanvas() { sky.width = innerWidth; sky.height = innerHeight; if (state) paint(state, true); }
-    function draw(t) {
-      const w = sky.width, h = sky.height, dt = Math.min(50, t - lastT); lastT = t;
-      const isBio = activeView === "scorer";
-      const gridColor = isBio ? "#1d4239" : "#1b3a66";
-      const cPrimary = isBio ? "#2ef29f" : "#00d4ff";
-      const cSecondary = isBio ? "#38d9ff" : "#3b82f6";
-      const cAccent = isBio ? "#ffb547" : "#60a5fa";
-
-      ctx.clearRect(0, 0, w, h);
-      ctx.globalAlpha = 0.2 + 0.2 * flash;
-      ctx.strokeStyle = gridColor;
-      ctx.lineWidth = 1;
-      ctx.beginPath();
-      for (let x = 0.5; x < w; x += G) { ctx.moveTo(x, 0); ctx.lineTo(x, h); }
-      for (let y = 0.5; y < h; y += G) { ctx.moveTo(0, y); ctx.lineTo(w, y); }
-      ctx.stroke();
-
-      for (const r of runs) {
-        if (!calm) r.pos = (r.pos + r.speed * dt * (1 + 4 * flash)) % 1;
-        const len = r.across ? w : h, lane = Math.floor(r.lane * (r.across ? h : w) / G) * G + 0.5, head = r.pos * (len + 160);
-        const [x0, y0, x1, y1] = r.across ? [head - 160, lane, head, lane] : [lane, head - 160, lane, head];
-        const hue = r.alt ? cSecondary : cPrimary;
-        const g = ctx.createLinearGradient(x0, y0, x1, y1);
-        g.addColorStop(0, hue + "00"); g.addColorStop(1, hue);
-        ctx.globalAlpha = 0.48 + 0.2 * flash; ctx.strokeStyle = g; ctx.lineWidth = 2;
-        ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
-      }
-
-      for (const s of spores) {
-        if (!calm) {
-          s.x = (s.x + s.vx * dt + 1) % 1;
-          s.y = (s.y + s.vy * dt * (1 + 3 * flash) + 1) % 1;
-          s.phase += dt * 0.0018;
-        }
-        const color = s.kind === 1 ? cSecondary : (s.kind === 2 ? cAccent : cPrimary);
-        const px = s.x * w, py = s.y * h, glow = 0.35 + 0.45 * (0.5 + 0.5 * Math.sin(s.phase)) + flash * 0.3;
-        const rad = ctx.createRadialGradient(px, py, 0, px, py, s.r * 4.5);
-        rad.addColorStop(0, color); rad.addColorStop(1, color + "00");
-        ctx.globalAlpha = Math.min(1, glow); ctx.fillStyle = rad;
-        ctx.beginPath(); ctx.arc(px, py, s.r * 4.5, 0, Math.PI * 2); ctx.fill();
-      }
-      ctx.globalAlpha = 1; flash *= 0.95;
-      if (!calm) requestAnimationFrame(draw);
-    }
-    addEventListener("resize", () => { sizeCanvas(); if (calm) draw(0); });
-
-    // --- AUTH & RIGHTS ---
+    // --- AUTH ---
     function applyRightsUI() {
-      const st = I18N[lang].stats;
-      const isEditor = Boolean(currentUser);
-      const btnToggle = $("#btnToggleRights");
-      if (isEditor) {
-        btnToggle.textContent = st.roleEditor;
-        btnToggle.className = "role-badge role-editor";
-        btnToggle.title = currentUser.email || "";
-      } else {
-        btnToggle.textContent = st.roleViewer;
-        btnToggle.className = "role-badge role-viewer";
-        btnToggle.title = "";
-        if (editingDocId) cancelEdit();
-      }
+      const st = I18N[lang].stats, isEditor = Boolean(currentUser), btn = $("#btnToggleRights");
+      btn.textContent = isEditor ? st.roleEditor : st.roleViewer;
+      btn.className = "role-badge " + (isEditor ? "role-editor" : "role-viewer");
+      btn.title = isEditor ? (currentUser.email || "") : "";
+      if (!isEditor && editingDocId) cancelEdit();
       $("#btnSaveRunDesktop").textContent = isEditor ? (editingDocId ? st.updateRun : st.saveRun) : st.saveSignIn;
       $("#btnSaveRunMobile").textContent = isEditor ? (editingDocId ? st.updateRun : st.saveRun) : st.saveSignInShort;
       document.querySelectorAll(".edit-only").forEach(e => { e.disabled = !isEditor; });
     }
-    function openLoginModal() {
-      $("#loginError").style.display = "none";
-      $("#loginModal").classList.add("open");
-      setTimeout(() => $("#loginEmail").focus(), 50);
-    }
+    function openLoginModal() { $("#loginError").style.display = "none"; $("#loginModal").classList.add("open"); setTimeout(() => $("#loginEmail").focus(), 50); }
     function closeLoginModal() { $("#loginModal").classList.remove("open"); $("#loginForm").reset(); }
     function requireEditor() { if (currentUser) return true; openLoginModal(); return false; }
 
@@ -1872,25 +1526,15 @@
     $("#btnCancelLogin").onclick = closeLoginModal;
     $("#loginModal").onclick = e => { if (e.target === $("#loginModal")) closeLoginModal(); };
     $("#loginForm").onsubmit = async e => {
-      e.preventDefault();
-      const st = I18N[lang].stats;
+      e.preventDefault(); const st = I18N[lang].stats;
       if (!auth) { $("#loginError").textContent = st.loginOffline; $("#loginError").style.display = "block"; return; }
-      $("#loginError").style.display = "none";
-      $("#btnSubmitLogin").disabled = true;
-      $("#btnSubmitLogin").textContent = st.loginBusy;
-      try {
-        await signInWithEmailAndPassword(auth, $("#loginEmail").value.trim(), $("#loginPassword").value);
-        closeLoginModal();
-      } catch {
-        $("#loginError").textContent = st.loginErr;
-        $("#loginError").style.display = "block";
-      } finally {
-        $("#btnSubmitLogin").disabled = false;
-        $("#btnSubmitLogin").textContent = st.loginSubmit;
-      }
+      $("#loginError").style.display = "none"; $("#btnSubmitLogin").disabled = true; $("#btnSubmitLogin").textContent = st.loginBusy;
+      try { await signInWithEmailAndPassword(auth, $("#loginEmail").value.trim(), $("#loginPassword").value); closeLoginModal(); }
+      catch { $("#loginError").textContent = st.loginErr; $("#loginError").style.display = "block"; }
+      finally { $("#btnSubmitLogin").disabled = false; $("#btnSubmitLogin").textContent = st.loginSubmit; }
     };
 
-    // --- TIMER & AUDIO ---
+    // --- SHARED 2:30 TIMER (HOME + STATS) ---
     let audioCtx = null, timeLeft = 150, timerInterval = null;
     function unlockAudio() {
       if (!audioCtx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) audioCtx = new AC(); }
@@ -1903,55 +1547,62 @@
         [0, 0.28, 0.56].forEach(offset => {
           const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
           osc.type = "square"; osc.frequency.setValueAtTime(880, now + offset);
-          gain.gain.setValueAtTime(0.32, now + offset);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.2);
+          gain.gain.setValueAtTime(0.3, now + offset); gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.2);
           osc.connect(gain); gain.connect(audioCtx.destination);
           osc.start(now + offset); osc.stop(now + offset + 0.22);
         });
       } catch {}
     }
     function renderTimer() {
-      const m = String(Math.floor(timeLeft / 60)).padStart(2, "0"), s = String(timeLeft % 60).padStart(2, "0");
-      $("#timerDisplay").textContent = `${m}:${s}`;
-      $("#timerDisplay").classList.toggle("timer-urgent", timeLeft <= 30);
+      const txt = `${String(Math.floor(timeLeft / 60)).padStart(2, "0")}:${String(timeLeft % 60).padStart(2, "0")}`;
+      const urgent = timeLeft <= 30;
+      $("#timerDisplay").textContent = txt;
+      $("#timerDisplay").classList.toggle("timer-urgent", urgent);
+      $("#homeTimerDisplay").textContent = txt;
+      $("#homeTimerDisplay").classList.toggle("timer-urgent", urgent);
+    }
+    function syncTimerButtons() {
+      const st = I18N[lang].stats, h = I18N[lang].home;
+      if (timerInterval) {
+        $("#btnStartTimer").textContent = st.timerPause; $("#btnStartTimer").className = "btn btn-amber btn-sm";
+        $("#btnHomeStartTimer").textContent = h.timerPause; $("#btnHomeStartTimer").className = "btn btn-amber btn-sm";
+      } else if (timeLeft < 150 && timeLeft > 0) {
+        $("#btnStartTimer").textContent = st.timerResume; $("#btnStartTimer").className = "btn btn-blue btn-sm";
+        $("#btnHomeStartTimer").textContent = h.timerResume; $("#btnHomeStartTimer").className = "btn btn-blue btn-sm";
+      } else {
+        $("#btnStartTimer").textContent = st.timerStart; $("#btnStartTimer").className = "btn btn-blue btn-sm";
+        $("#btnHomeStartTimer").textContent = h.timerStart; $("#btnHomeStartTimer").className = "btn btn-blue btn-sm";
+      }
     }
     function resetTimer() {
       clearInterval(timerInterval); timerInterval = null; timeLeft = 150;
-      $("#btnStartTimer").textContent = I18N[lang].stats.timerStart;
-      $("#btnStartTimer").className = "btn btn-blue btn-sm";
-      renderTimer();
+      syncTimerButtons(); renderTimer();
     }
-    $("#btnStartTimer").onclick = () => {
-      const st = I18N[lang].stats;
-      unlockAudio();
+    function toggleTimer() {
+      const st = I18N[lang].stats; unlockAudio();
       if (!timerInterval) {
         if (timeLeft <= 0) timeLeft = 150;
-        $("#btnStartTimer").textContent = st.timerPause;
-        $("#btnStartTimer").className = "btn btn-amber btn-sm";
         timerInterval = setInterval(() => {
           if (timeLeft > 0) { timeLeft--; renderTimer(); }
-          else {
-            resetTimer(); playTimerEndSound();
-            if (navigator.vibrate) navigator.vibrate([200, 100, 200]);
-            showToast(st.timerDone, "warn");
-          }
+          else { resetTimer(); playTimerEndSound(); if (navigator.vibrate) navigator.vibrate([200, 100, 200]); showToast(st.timerDone, "warn"); }
         }, 1000);
       } else {
         clearInterval(timerInterval); timerInterval = null;
-        $("#btnStartTimer").textContent = st.timerResume;
-        $("#btnStartTimer").className = "btn btn-blue btn-sm";
       }
-    };
+      syncTimerButtons();
+    }
+    $("#btnStartTimer").onclick = toggleTimer;
+    $("#btnHomeStartTimer").onclick = toggleTimer;
     $("#btnResetTimer").onclick = resetTimer;
+    $("#btnHomeResetTimer").onclick = resetTimer;
 
-    // --- INPUTS & MISSIONS UI ---
+    // --- INPUTS & MISSIONS ---
     $("#btnPrecMinus").onclick = () => { precision = Math.max(0, precision - 1); $("#precisionVal").textContent = precision; };
     $("#btnPrecPlus").onclick = () => { precision = Math.min(6, precision + 1); $("#precisionVal").textContent = precision; };
     $("#pointsInput").oninput = () => { points = Math.max(0, parseInt($("#pointsInput").value, 10) || 0); updateCurrentSummary(); };
 
     function buildMissionsUI() {
-      const st = I18N[lang].stats;
-      const list = $("#missionsList"); list.innerHTML = "";
+      const st = I18N[lang].stats, list = $("#missionsList"); list.innerHTML = "";
       for (let i = 1; i <= 15; i++) {
         const key = `M${String(i).padStart(2, "0")}`;
         const row = el("div", { className: "mission-row" }, list);
@@ -1969,15 +1620,12 @@
       buildMissionsUI(); updateCurrentSummary();
     }
     function cancelEdit() { editingDocId = null; $("#editingBanner").classList.remove("active"); resetForm(); applyRightsUI(); }
-    $("#btnCancelEdit").onclick = cancelEdit;
-    $("#btnResetMissions").onclick = resetForm;
+    $("#btnCancelEdit").onclick = cancelEdit; $("#btnResetMissions").onclick = resetForm;
 
     function calcPercent(ok, half, total = 15) { return total ? ((ok + 0.5 * half) / total) * 100 : 0; }
     function updateCurrentSummary() {
       const vals = Object.values(missionState);
-      const ok = vals.filter(v => v === "toimis").length;
-      const half = vals.filter(v => v === "toimis pooleldi").length;
-      const fail = vals.filter(v => v === "ei toiminud").length;
+      const ok = vals.filter(v => v === "toimis").length, half = vals.filter(v => v === "toimis pooleldi").length, fail = vals.filter(v => v === "ei toiminud").length;
       const pct = calcPercent(ok, half, 15).toFixed(1);
       $("#currentSummary").textContent = I18N[lang].stats.summary(ok, half, fail, pct, points);
       $("#mobilePctBadge").textContent = I18N[lang].stats.mobileBadge(pct, points);
@@ -1999,30 +1647,15 @@
     }
     function getMonthlyStats() {
       const groups = {};
-      for (const r of history) {
-        const m = (r.Timestamp || "").slice(0, 7) || I18N[lang].stats.unknownMonth;
-        (groups[m] ||= []).push(r);
-      }
+      for (const r of history) { (groups[(r.Timestamp || "").slice(0, 7) || I18N[lang].stats.unknownMonth] ||= []).push(r); }
       return Object.keys(groups).sort().reverse().map(m => {
         const rows = groups[m], c = rows.length, ptsArr = rows.map(r => Number(r.Points) || 0);
         return {
-          Month: m, Runs: c,
-          Avg_Points: Math.round(ptsArr.reduce((a, b) => a + b, 0) / c),
-          Best_Points: Math.max(...ptsArr),
+          Month: m, Runs: c, Avg_Points: Math.round(ptsArr.reduce((a, b) => a + b, 0) / c), Best_Points: Math.max(...ptsArr),
           Avg_Percent: Number((rows.reduce((a, b) => a + (Number(b.Tootamise_Protsent) || 0), 0) / c).toFixed(1)),
           Avg_Precision: Number((rows.reduce((a, b) => a + (Number(b.Precision) || 0), 0) / c).toFixed(1))
         };
       });
-    }
-
-    function updateHomeKPIs() {
-      const n = history.length;
-      const avgPts = n ? Math.round(history.reduce((a, b) => a + (Number(b.Points) || 0), 0) / n) : 0;
-      const avgPct = n ? `${(history.reduce((a, b) => a + (Number(b.Tootamise_Protsent) || 0), 0) / n).toFixed(1)}%` : "0.0%";
-      $("#hkRuns").textContent = n;
-      $("#hkAvgPts").textContent = avgPts;
-      $("#hkAvgPct").textContent = avgPct;
-      $("#hkCurrScore").textContent = state ? state.total : 0;
     }
 
     function renderTablesAndKPIs() {
@@ -2052,15 +1685,13 @@
         tr.innerHTML = `<td><strong>${m.Mission}</strong></td><td>${m.Toimis}</td><td>${m.Pooleldi}</td><td>${m.Ei_Toiminud}</td><td><strong>${m.Tootamise_Protsent.toFixed(1)}%</strong></td>`;
         miBody.appendChild(tr);
       });
-      updateHomeKPIs();
     }
 
     document.querySelectorAll(".tab-btn").forEach(btn => {
       btn.onclick = () => {
         document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
         document.querySelectorAll(".tab-content").forEach(c => c.classList.remove("active"));
-        btn.classList.add("active");
-        $("#" + btn.dataset.tab).classList.add("active");
+        btn.classList.add("active"); $("#" + btn.dataset.tab).classList.add("active");
       };
     });
 
@@ -2083,48 +1714,31 @@
       downloadCSV(`fll_monthly_stats_${new Date().toISOString().slice(0, 10)}.csv`, ["Month", "Runs", "Avg_Points", "Best_Points", "Avg_Percent", "Avg_Precision"], getMonthlyStats());
     };
 
-    // --- SAVE / EDIT / DELETE ---
     async function saveRun() {
-      const st = I18N[lang].stats;
-      if (!requireEditor()) return;
+      const st = I18N[lang].stats; if (!requireEditor()) return;
       const now = new Date(), safePoints = Math.max(0, parseInt($("#pointsInput").value, 10) || 0);
-      let ok = 0, half = 0, fail = 0;
-      const payload = { Precision: precision, Points: safePoints };
-      for (const [k, v] of Object.entries(missionState)) {
-        payload[k] = v;
-        if (v === "toimis") ok++; else if (v === "toimis pooleldi") half++; else fail++;
-      }
+      let ok = 0, half = 0, fail = 0; const payload = { Precision: precision, Points: safePoints };
+      for (const [k, v] of Object.entries(missionState)) { payload[k] = v; if (v === "toimis") ok++; else if (v === "toimis pooleldi") half++; else fail++; }
       payload.Toimis_Count = ok; payload.Pooleldi_Count = half; payload.Ei_Toiminud_Count = fail;
       payload.Tootamise_Protsent = Number(calcPercent(ok, half, 15).toFixed(1));
 
       if (editingDocId) {
         if (cloudReady && db && !String(editingDocId).startsWith("local_")) {
           $("#syncStatus").textContent = st.syncUpdating;
-          try { await updateDoc(doc(db, "runs", editingDocId), payload); }
-          catch { return showToast(st.toastPermErr, "err"); }
-        } else {
-          history = history.map(r => r.id === editingDocId ? { ...r, ...payload } : r);
-          saveLocal(); renderTablesAndKPIs();
-        }
+          try { await updateDoc(doc(db, "runs", editingDocId), payload); } catch { return showToast(st.toastPermErr, "err"); }
+        } else { history = history.map(r => r.id === editingDocId ? { ...r, ...payload } : r); saveLocal(); renderTablesAndKPIs(); }
         cancelEdit(); showToast(st.toastUpdated); window.scrollTo({ top: 0, behavior: "smooth" }); return;
       }
-
       const runData = { Timestamp: now.toISOString().replace("T", " ").slice(0, 19), createdAt: now.getTime(), ...payload };
       if (cloudReady && runsCol) {
-        try { $("#syncStatus").textContent = st.syncSaving; await addDoc(runsCol, runData); }
-        catch { return showToast(st.toastPermErr, "err"); }
-      } else {
-        history.push({ id: `local_${now.getTime()}`, Run: history.length + 1, ...runData });
-        saveLocal(); renderTablesAndKPIs();
-      }
+        try { $("#syncStatus").textContent = st.syncSaving; await addDoc(runsCol, runData); } catch { return showToast(st.toastPermErr, "err"); }
+      } else { history.push({ id: `local_${now.getTime()}`, Run: history.length + 1, ...runData }); saveLocal(); renderTablesAndKPIs(); }
       resetForm(); resetTimer(); showToast(st.toastSaved); window.scrollTo({ top: 0, behavior: "smooth" });
     }
-    $("#btnSaveRunDesktop").onclick = saveRun;
-    $("#btnSaveRunMobile").onclick = saveRun;
+    $("#btnSaveRunDesktop").onclick = saveRun; $("#btnSaveRunMobile").onclick = saveRun;
 
     $("#btnEditSelected").onclick = () => {
-      const st = I18N[lang].stats;
-      if (!requireEditor()) return;
+      const st = I18N[lang].stats; if (!requireEditor()) return;
       if (!selectedDocId) return showToast(st.toastSelectRow, "warn");
       const target = history.find(r => r.id === selectedDocId); if (!target) return;
       editingDocId = target.id;
@@ -2137,49 +1751,30 @@
     };
 
     $("#btnDeleteSelected").onclick = async () => {
-      const st = I18N[lang].stats;
-      if (!requireEditor()) return;
+      const st = I18N[lang].stats; if (!requireEditor()) return;
       if (!selectedDocId) return showToast(st.toastSelectRow, "warn");
       const target = history.find(r => r.id === selectedDocId); if (!target) return;
       if (!await showConfirm(st.confirmDelTitle, st.confirmDelMsg(target.Run))) return;
       if (cloudReady && db && !String(selectedDocId).startsWith("local_")) {
-        try { await deleteDoc(doc(db, "runs", selectedDocId)); }
-        catch { return showToast(st.toastPermErr, "err"); }
-      } else {
-        history = history.filter(r => r.id !== selectedDocId).map((r, i) => ({ ...r, Run: i + 1 }));
-        saveLocal(); renderTablesAndKPIs();
-      }
-      if (editingDocId === selectedDocId) cancelEdit();
-      selectedDocId = null; showToast(st.toastDeleted(target.Run));
+        try { await deleteDoc(doc(db, "runs", selectedDocId)); } catch { return showToast(st.toastPermErr, "err"); }
+      } else { history = history.filter(r => r.id !== selectedDocId).map((r, i) => ({ ...r, Run: i + 1 })); saveLocal(); renderTablesAndKPIs(); }
+      if (editingDocId === selectedDocId) cancelEdit(); selectedDocId = null; showToast(st.toastDeleted(target.Run));
     };
 
     $("#btnDeleteAll").onclick = async () => {
-      const st = I18N[lang].stats;
-      if (!requireEditor()) return;
+      const st = I18N[lang].stats; if (!requireEditor()) return;
       if (!history.length) return showToast(st.toastNoRunsDel, "warn");
       if (!await showConfirm(st.confirmDelAllTitle, st.confirmDelAllMsg(history.length))) return;
       if (cloudReady && runsCol) {
-        try {
-          const snap = await getDocs(runsCol), batch = writeBatch(db);
-          snap.docs.forEach(d => batch.delete(d.ref));
-          await batch.commit();
-        } catch { return showToast(st.toastPermErr, "err"); }
+        try { const snap = await getDocs(runsCol), batch = writeBatch(db); snap.docs.forEach(d => batch.delete(d.ref)); await batch.commit(); }
+        catch { return showToast(st.toastPermErr, "err"); }
       }
-      history = []; saveLocal(); selectedDocId = null; cancelEdit(); renderTablesAndKPIs();
-      showToast(st.toastAllDeleted);
+      history = []; saveLocal(); selectedDocId = null; cancelEdit(); renderTablesAndKPIs(); showToast(st.toastAllDeleted);
     };
 
-    // --- INIT ---
     async function init() {
-      loadLocal();
-      applyLangUI();
-      buildScorer();
-      renderTimer();
-      sizeCanvas();
-      draw(0);
-      await document.fonts.ready;
-      refreshScorer(true);
-
+      loadLocal(); applyLangUI(); buildScorer(); renderTimer();
+      await document.fonts.ready; refreshScorer();
       const firebaseConfig = {
         apiKey: "AIzaSyCnEadFpGqTt3oBEa8rNCibfoxFvfsON2s",
         authDomain: "fll-statistika.firebaseapp.com",
@@ -2191,26 +1786,14 @@
       };
       try {
         const app = initializeApp(firebaseConfig);
-        auth = getAuth(app);
-        db = getFirestore(app);
-        runsCol = collection(db, "runs");
+        auth = getAuth(app); db = getFirestore(app); runsCol = collection(db, "runs");
         onAuthStateChanged(auth, user => { currentUser = user; applyRightsUI(); });
         onSnapshot(query(runsCol, orderBy("createdAt", "asc")), snapshot => {
-          cloudReady = true;
-          lastSyncState = "synced";
+          cloudReady = true; lastSyncState = "synced";
           history = snapshot.docs.map((d, idx) => ({ id: d.id, Run: idx + 1, ...d.data() }));
-          saveLocal();
-          renderSyncStatus();
-          renderTablesAndKPIs();
-        }, () => {
-          cloudReady = false;
-          lastSyncState = "offline";
-          renderSyncStatus();
-        });
-      } catch {
-        lastSyncState = "offline";
-        renderSyncStatus();
-      }
+          saveLocal(); renderSyncStatus(); renderTablesAndKPIs();
+        }, () => { cloudReady = false; lastSyncState = "offline"; renderSyncStatus(); });
+      } catch { lastSyncState = "offline"; renderSyncStatus(); }
     }
     init();
   </script>
